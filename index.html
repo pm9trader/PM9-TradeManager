@@ -448,7 +448,15 @@
     body.is-light .pm9-update-strip p{color:#506c88}
     @media(max-width:780px){.pm9-update-strip{align-items:flex-start;flex-direction:column}.pm9-update-badge{width:88px;height:88px;flex-basis:88px;border-radius:22px}.pm9-update-badge strong{font-size:36px}}
 
-  </style>
+  
+    /* Strict language visibility: keep inactive-language copy hidden in every section. */
+    .fa-inline, .fa-block { display: none !important; }
+    .en-inline { display: inline !important; }
+    .en-block { display: block !important; }
+    body.is-fa .en-inline, body.is-fa .en-block { display: none !important; }
+    body.is-fa .fa-inline { display: inline !important; }
+    body.is-fa .fa-block { display: block !important; }
+</style>
 </head>
 <body>
   <div class="ambient" id="page-top" aria-hidden="true"></div>
@@ -471,7 +479,7 @@
         <a href="#payment"><span class="en-inline">Payment</span><span class="fa-inline">پرداخت</span></a>
       </nav>
       <div class="navright">
-        <button class="langbtn" id="langToggle" type="button" aria-label="Switch language">فارسی</button>
+        <button class="langbtn" id="langToggle" type="button" aria-label="Switch to Persian">FA</button>
         <button class="themeBtn" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">☼</button>
         <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Try PM9 free</span><span class="fa-inline">شروع تست رایگان</span></a>
         <button class="menuBtn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -892,8 +900,9 @@
       }
       function applyPaymentCopy() {
         const lang = body.classList.contains('is-fa') ? 'fa' : 'en';
+        const activeClass = lang === 'fa' ? '.fa-inline[data-payment-copy]' : '.en-inline[data-payment-copy]';
         const copy = siteConfig.payment && siteConfig.payment[lang] ? siteConfig.payment[lang] : DEFAULT_CONFIG.payment[lang];
-        document.querySelectorAll('[data-payment-copy]').forEach(el => {
+        document.querySelectorAll(activeClass).forEach(el => {
           const key = el.dataset.paymentCopy;
           if (copy && typeof copy[key] === 'string') el.textContent = copy[key];
         });
@@ -972,8 +981,8 @@
         body.classList.toggle('is-fa', fa);
         root.lang = fa ? 'fa' : 'en';
         root.dir = fa ? 'rtl' : 'ltr';
-        langToggle.textContent = fa ? 'English' : 'فارسی';
-        langToggle.setAttribute('aria-label', fa ? 'Switch to English' : 'تغییر زبان به فارسی');
+        langToggle.textContent = fa ? 'EN' : 'FA';
+        langToggle.setAttribute('aria-label', fa ? 'Switch to English' : 'Switch to Persian');
         document.title = 'PM9 TradeManager v' + siteConfig.version + (fa ? ' — مدیریت معاملات در متاتریدر ۵' : ' — MT5 Trade Management');
         const meta = document.querySelector('meta[name="description"]');
         meta.content = fa
