@@ -420,6 +420,33 @@
     @media(max-width:780px){.nav{height:68px}.navright{width:182px;min-width:182px;flex:0 0 182px}.payment-heading{grid-template-columns:auto 1fr;gap:13px}.crypto-chip{grid-column:1/-1;justify-self:start;margin-inline-start:75px}.payment-steps{grid-template-columns:1fr}.payment-step{padding:16px}.payment-secure-note{width:100%;margin-inline-start:0}.price-card.featured{transform:none}.price-card.featured:hover{transform:translateY(-4px)}}
     @media(max-width:520px){.navright{width:178px;min-width:178px;flex-basis:178px;gap:7px}.langbtn{width:76px;min-width:76px;flex-basis:76px;padding:8px 6px}.themeBtn{width:40px;flex-basis:40px}.menuBtn{width:40px}.payment-shell{padding:20px 16px}.payment-heading{grid-template-columns:1fr;gap:10px}.payment-emblem{width:50px;height:50px;font-size:28px;border-radius:15px}.crypto-chip{margin-inline-start:0}.payment-heading p{font-size:14px}.payment-step p{font-size:13px}.price-now strong{font-size:35px}.price-card{padding:24px 20px}.popular-badge{top:15px;right:15px}body.is-fa .popular-badge{left:15px}.back-to-top{bottom:15px;right:15px}body.is-fa .back-to-top{left:15px}}
 
+
+    /* PM9 v19.46 visual refresh: new-tool showcase and update strip */
+    .pm9-new-tools{position:relative;overflow:hidden;background:
+      radial-gradient(ellipse at 8% 22%,rgba(32,144,232,.12),transparent 35%),
+      radial-gradient(ellipse at 92% 70%,rgba(57,208,183,.09),transparent 32%),
+      linear-gradient(180deg,rgba(9,25,48,.34),transparent)}
+    .pm9-new-tools:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(83,190,255,.55),rgba(64,224,190,.45),transparent)}
+    .pm9-new-grid{gap:22px}
+    .pm9-new-card{border-color:rgba(80,175,245,.3);box-shadow:0 22px 58px rgba(0,0,0,.28),0 0 32px rgba(31,133,218,.08);transition:transform .28s,border-color .28s,box-shadow .28s}
+    .pm9-new-card:hover{transform:translateY(-6px);border-color:rgba(83,202,255,.62);box-shadow:0 28px 70px rgba(0,0,0,.34),0 0 38px rgba(31,133,218,.14)}
+    .pm9-new-card .shot-stage{background:linear-gradient(145deg,#061323,#0c1d32);padding:16px}
+    .pm9-new-card img{max-height:520px;object-fit:contain}
+    .pm9-update-strip{margin-top:24px;padding:25px 28px;border-radius:22px;border:1px solid rgba(73,190,225,.28);background:linear-gradient(110deg,rgba(16,67,103,.48),rgba(13,37,66,.86) 58%,rgba(20,65,72,.48));display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 18px 48px rgba(0,0,0,.18)}
+    .pm9-update-label{display:inline-flex;padding:5px 10px;border-radius:99px;border:1px solid rgba(81,208,195,.28);background:rgba(45,197,170,.09);color:#70e3ce;font-size:11px;font-weight:850;letter-spacing:.12em}
+    .pm9-update-strip h3{margin:10px 0 6px;font-size:20px;color:#f2f8ff}
+    .pm9-update-strip p{margin:0;color:#b4c8df;font-size:14px;line-height:2}
+    .pm9-update-badge{flex:0 0 112px;width:112px;height:112px;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#0e8eaa,#1762a8 65%,#243d83);border:1px solid rgba(124,226,255,.45);box-shadow:0 12px 36px rgba(13,133,188,.24);color:white}
+    .pm9-update-badge strong{font-size:44px;line-height:1;font-weight:900}
+    .pm9-update-badge span{font-size:10px;font-weight:850;letter-spacing:.08em;margin-top:6px}
+    body.is-fa .pm9-update-label{letter-spacing:0}
+    body.is-light .pm9-new-tools{background:linear-gradient(180deg,rgba(219,239,255,.52),transparent)}
+    body.is-light .pm9-new-card{background:#fff}
+    body.is-light .pm9-update-strip{background:linear-gradient(110deg,#e5f5ff,#f5fbff 60%,#e8f8f5);border-color:rgba(42,130,185,.24)}
+    body.is-light .pm9-update-strip h3{color:#173b5b}
+    body.is-light .pm9-update-strip p{color:#506c88}
+    @media(max-width:780px){.pm9-update-strip{align-items:flex-start;flex-direction:column}.pm9-update-badge{width:88px;height:88px;flex-basis:88px;border-radius:22px}.pm9-update-badge strong{font-size:36px}}
+
   </style>
 </head>
 <body>
@@ -433,6 +460,7 @@
       <nav class="navlinks" id="navlinks" aria-label="Main navigation">
         <a href="#home"><span class="en-inline">Home</span><span class="fa-inline">خانه</span></a>
         <a href="#screenshots"><span class="en-inline">Showcase</span><span class="fa-inline">نمایش</span></a>
+        <a href="#new-tools"><span class="en-inline">New tools</span><span class="fa-inline">ابزارهای جدید</span></a>
         <a href="#features"><span class="en-inline">Tools</span><span class="fa-inline">امکانات</span></a>
         <a href="#position-tools"><span class="en-inline">Positions</span><span class="fa-inline">پوزیشن‌ها</span></a>
         <a href="#risk"><span class="en-inline">Prop guard</span><span class="fa-inline">محافظ پراپ</span></a>
@@ -458,13 +486,13 @@
         <div class="audience-line"><span class="en-inline">For scalpers, active traders and prop traders</span><span class="fa-inline">مناسب اسکالپرها، معامله‌گران فعال و تریدرهای پراپ</span></div>
         <p><span class="en-inline">Manage open positions, place visual pending orders, monitor configurable limits and review trading performance — all from a flexible panel inside MetaTrader 5.</span><span class="fa-inline">پوزیشن‌های باز را مدیریت کنید، سفارش‌های معلق را به‌صورت بصری بسازید، محدودیت‌های قابل تنظیم را زیر نظر بگیرید و عملکرد معاملاتی را بررسی کنید؛ همه از طریق یک پنل شناور در متاتریدر ۵.</span></p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Start the 3-day demo trial</span><span class="fa-inline">شروع تست رایگان ۳ روزه</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Start the 14-day demo trial</span><span class="fa-inline">شروع تست رایگان ۱۴ روزه</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn btn-ghost" data-email-link href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20License%20Enquiry"><span class="en-inline">Ask about a license</span><span class="fa-inline">سؤال درباره خرید لایسنس</span></a>
         </div>
         <div class="microtrust">
           <span><b class="check">✓</b><span class="en-inline">English & Persian UI</span><span class="fa-inline">رابط فارسی و انگلیسی</span></span>
           <span><b class="check">✓</b><span class="en-inline">5 customizable themes</span><span class="fa-inline">۵ تم قابل انتخاب</span></span>
-          <span><b class="check">✓</b><span class="en-inline">3-day demo trial</span><span class="fa-inline">۳ روز تست روی حساب دمو</span></span>
+          <span><b class="check">✓</b><span class="en-inline">14-day demo trial</span><span class="fa-inline">۱۴ روز تست روی حساب دمو</span></span>
         </div>
       </div>
       <div class="hero-art" aria-label="Actual PM9 TradeManager interface screenshot">
@@ -536,6 +564,52 @@
               <a class="shot-zoom shot-link" data-en-href="assets/PM9-Report-English-Clean-2x.png" data-fa-href="assets/PM9-Report-Persian-Clean-2x.png" href="assets/PM9-Report-English-Clean-2x.png" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
             </figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="new-tools" class="screenshot-section pm9-new-tools">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker"><span class="en-inline">THE LATEST IN PM9</span><span class="fa-inline">امکانات تازه PM9</span></div>
+          <h2><span class="en-inline">More market context. More control.</span><span class="fa-inline">دید بهتر از بازار؛ کنترل بیشتر</span></h2>
+          <p><span class="en-inline">Explore the built-in Trading Sessions panel and the Forex Factory economic calendar — both available directly from your PM9 workflow.</span><span class="fa-inline">پنل سشن‌های معاملاتی و تقویم اقتصادی فارکس فکتوری را مستقیماً در جریان کاری PM9 در اختیار داشته باشید.</span></p>
+        </div>
+        <div class="screenshot-grid pm9-new-grid">
+          <figure class="screenshot-card pm9-new-card">
+            <div class="shot-stage">
+              <a class="shot-link" data-en-href="assets/PM9-Sessions-English.webp" data-fa-href="assets/PM9-Sessions-Persian.webp" href="assets/PM9-Sessions-English.webp" target="_blank" rel="noopener">
+                <img class="language-shot" data-en-src="assets/PM9-Sessions-English.webp" data-fa-src="assets/PM9-Sessions-Persian.webp" src="assets/PM9-Sessions-English.webp" alt="PM9 Trading Sessions panel" data-en-alt="PM9 Trading Sessions panel in English" data-fa-alt="پنل سشن‌های معاملاتی PM9 به زبان فارسی" loading="lazy" decoding="async">
+              </a>
+            </div>
+            <figcaption class="shot-info">
+              <div class="shot-kicker">NEW · <span class="en-inline">TRADING SESSIONS</span><span class="fa-inline">سشن‌های معاملاتی</span></div>
+              <h3><span class="en-inline">Know which sessions are active.</span><span class="fa-inline">از وضعیت سشن‌های بازار باخبر باشید.</span></h3>
+              <p><span class="en-inline">Track Sydney, Tokyo, London and New York with live session times, remaining time and overlap information. Switch between system time and the available time display.</span><span class="fa-inline">وضعیت سیدنی، توکیو، لندن و نیویورک را همراه با ساعت زنده، زمان باقی‌مانده و هم‌پوشانی سشن‌ها دنبال کنید. نمایش زمان را نیز بین حالت‌های موجود تغییر دهید.</span></p>
+              <a class="shot-zoom shot-link" data-en-href="assets/PM9-Sessions-English.webp" data-fa-href="assets/PM9-Sessions-Persian.webp" href="assets/PM9-Sessions-English.webp" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
+            </figcaption>
+          </figure>
+          <figure class="screenshot-card pm9-new-card">
+            <div class="shot-stage">
+              <a class="shot-link" data-en-href="assets/PM9-ForexFactory-English.webp" data-fa-href="assets/PM9-ForexFactory-Persian.webp" href="assets/PM9-ForexFactory-English.webp" target="_blank" rel="noopener">
+                <img class="language-shot" data-en-src="assets/PM9-ForexFactory-English.webp" data-fa-src="assets/PM9-ForexFactory-Persian.webp" src="assets/PM9-ForexFactory-English.webp" alt="PM9 Forex Factory economic calendar" data-en-alt="Forex Factory economic calendar panel in English" data-fa-alt="پنل تقویم اقتصادی فارکس فکتوری به زبان فارسی" loading="lazy" decoding="async">
+              </a>
+            </div>
+            <figcaption class="shot-info">
+              <div class="shot-kicker">NEW · <span class="en-inline">FOREX FACTORY CALENDAR</span><span class="fa-inline">تقویم اقتصادی فارکس فکتوری</span></div>
+              <h3><span class="en-inline">Keep an eye on the day's economic events.</span><span class="fa-inline">اخبار و رویدادهای اقتصادی روز را دنبال کنید.</span></h3>
+              <p><span class="en-inline">View scheduled economic releases with currency filters, event times, actual figures, forecasts and previous readings in a dedicated panel.</span><span class="fa-inline">اخبار اقتصادی زمان‌بندی‌شده را با فیلتر ارزها، ساعت رویداد، مقادیر واقعی، پیش‌بینی و ارقام قبلی در یک پنل اختصاصی مشاهده کنید.</span></p>
+              <a class="shot-zoom shot-link" data-en-href="assets/PM9-ForexFactory-English.webp" data-fa-href="assets/PM9-ForexFactory-Persian.webp" href="assets/PM9-ForexFactory-English.webp" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="pm9-update-strip">
+          <div><span class="pm9-update-label"><span class="en-inline">ALSO IMPROVED</span><span class="fa-inline">بهبودهای دیگر</span></span>
+            <h3><span class="en-inline">A more refined trading workflow.</span><span class="fa-inline">جریان کاری روان‌تر و حرفه‌ای‌تر</span></h3>
+            <p><span class="en-inline">Independent position management · configurable automatic SL/TP · multiple visual themes · quick SL/TP adjustment with up/down arrows and pip-based steps · live broker clock with seconds · bug fixes and performance improvements.</span><span class="fa-inline">مدیریت مستقل هر پوزیشن · استاپ و تی‌پی خودکار با تنظیمات قابل شخصی‌سازی · تم‌های متنوع · تغییر سریع استاپ و تی‌پی با فلش‌های بالا و پایین و گام بر اساس پیپ · ساعت زنده بروکر همراه با ثانیه · رفع باگ و بهبود عملکرد.</span></p>
+          </div>
+          <div class="pm9-update-badge"><strong>14</strong><span><span class="en-inline">DAYS FREE</span><span class="fa-inline">روز تست رایگان</span></span></div>
         </div>
       </div>
     </section>
@@ -645,15 +719,15 @@
       <div class="wrap">
         <div class="section-head"><div class="kicker"><span class="en-inline">GET STARTED</span><span class="fa-inline">شروع کار با PM9</span></div>
           <h2><span class="en-inline">Try the full workflow on a demo account</span><span class="fa-inline">ابتدا امکانات را روی حساب دمو امتحان کنید</span></h2>
-          <p><span class="en-inline">The source version includes a self-starting 3-day trial for demo accounts. No trial license file is needed to begin the demo trial.</span><span class="fa-inline">در این نسخه، تست رایگان سه‌روزه روی حساب دمو به‌صورت خودکار شروع می‌شود و برای آغاز دورهٔ تست، فایل لایسنس آزمایشی لازم نیست.</span></p>
+          <p><span class="en-inline">The source version includes a self-starting 14-day trial for demo accounts. No trial license file is needed to begin the demo trial.</span><span class="fa-inline">در این نسخه، تست رایگان دوهفته‌ای روی حساب دمو به‌صورت خودکار شروع می‌شود و برای آغاز دورهٔ تست، فایل لایسنس آزمایشی لازم نیست.</span></p>
         </div>
         <div class="steps">
           <article class="step"><h3><span class="en-inline">Install PM9 in MT5 Desktop</span><span class="fa-inline">نصب در نسخه دسکتاپ MT5</span></h3><p><span class="en-inline">Download the PM9 Expert Advisor from the official PM9 Telegram channel, then add it to MetaTrader 5 and attach it to your chart.</span><span class="fa-inline">فایل اکسپرت PM9 را از کانال رسمی تلگرام دریافت کنید، سپس آن را به متاتریدر ۵ اضافه کرده و روی چارت مورد نظر اجرا کنید.</span></p></article>
-          <article class="step"><h3><span class="en-inline">Run it on a demo account</span><span class="fa-inline">اجرا روی حساب دمو</span></h3><p><span class="en-inline">The 3-day trial starts automatically on its first run on a demo account. Explore the panel and its tools in a simulated environment.</span><span class="fa-inline">با اولین اجرا روی حساب دمو، دورهٔ تست سه‌روزه آغاز می‌شود. پنل و ابزارهای آن را در محیط آزمایشی بررسی کنید.</span></p></article>
+          <article class="step"><h3><span class="en-inline">Run it on a demo account</span><span class="fa-inline">اجرا روی حساب دمو</span></h3><p><span class="en-inline">The 14-day trial starts automatically on its first run on a demo account. Explore the panel and its tools in a simulated environment.</span><span class="fa-inline">با اولین اجرا روی حساب دمو، دورهٔ تست دوهفته‌ای آغاز می‌شود. پنل و ابزارهای آن را در محیط آزمایشی بررسی کنید.</span></p></article>
           <article class="step"><h3><span class="en-inline">Request your license</span><span class="fa-inline">درخواست لایسنس</span></h3><p><span class="en-inline">For a paid license, contact PM9 support. Activation is linked to the device code, authorized account number(s) and broker server name(s).</span><span class="fa-inline">برای دریافت لایسنس با پشتیبانی PM9 تماس بگیرید. فعال‌سازی به کد دستگاه، شماره حساب‌های مجاز و نام سرور بروکر متصل می‌شود.</span></p></article>
         </div>
         <div class="trial-box">
-          <div><h3><span class="en-inline">Your 3-day trial starts on demo — not on a real account.</span><span class="fa-inline">تست سه‌روزه روی دمو شروع می‌شود، نه روی حساب واقعی.</span></h3><p><span class="en-inline">A real account without a valid paid license remains locked. The free trial is intended for demo testing only.</span><span class="fa-inline">حساب واقعی بدون لایسنس معتبر در حالت قفل می‌ماند. نسخهٔ آزمایشی رایگان صرفاً برای تست روی حساب دمو است.</span></p></div>
+          <div><h3><span class="en-inline">Your 14-day trial starts on demo — not on a real account.</span><span class="fa-inline">تست دوهفته‌ای روی دمو شروع می‌شود، نه روی حساب واقعی.</span></h3><p><span class="en-inline">A real account without a valid paid license remains locked. The free trial is intended for demo testing only.</span><span class="fa-inline">حساب واقعی بدون لایسنس معتبر در حالت قفل می‌ماند. نسخهٔ آزمایشی رایگان صرفاً برای تست روی حساب دمو است.</span></p></div>
           <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Go to download & support</span><span class="fa-inline">رفتن به دانلود و پشتیبانی</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
         </div>
       </div>
@@ -663,13 +737,13 @@
       <div class="wrap">
         <div class="section-head"><div class="kicker"><span class="en-inline">DOWNLOAD · UPDATES · SUPPORT</span><span class="fa-inline">دانلود · اطلاع از به‌روزرسانی‌ها · پشتیبانی</span></div>
           <h2><span class="en-inline">Get the trial and stay in touch with PM9.</span><span class="fa-inline">نسخه آزمایشی را دریافت کنید و با PM9 در ارتباط بمانید.</span></h2>
-          <p><span class="en-inline">The 3-day trial starts automatically on a demo account. Use the Telegram channel for the EA download and release updates; contact support for purchase and license questions.</span><span class="fa-inline">تست سه‌روزه با اجرای اکسپرت روی حساب دمو به‌صورت خودکار شروع می‌شود. برای دانلود اکسپرت و اطلاع از نسخه‌های جدید به کانال تلگرام مراجعه کنید و برای خرید و لایسنس با پشتیبانی در ارتباط باشید.</span></p>
+          <p><span class="en-inline">The 14-day trial starts automatically on a demo account. Use the Telegram channel for the EA download and release updates; contact support for purchase and license questions.</span><span class="fa-inline">تست دوهفته‌ای با اجرای اکسپرت روی حساب دمو به‌صورت خودکار شروع می‌شود. برای دانلود اکسپرت و اطلاع از نسخه‌های جدید به کانال تلگرام مراجعه کنید و برای خرید و لایسنس با پشتیبانی در ارتباط باشید.</span></p>
         </div>
         <div class="contact-grid">
           <article class="contact-card" id="contact-support"><div class="iconbox">✉</div><h3><span class="en-inline">Contact support</span><span class="fa-inline">تماس با پشتیبانی</span></h3><p><span class="en-inline">For license enquiries, pricing, activation and technical support.</span><span class="fa-inline">برای پرسش درباره لایسنس، قیمت، فعال‌سازی و پشتیبانی فنی.</span></p><span class="contact-address" data-contact-email>pm9support@gmail.com</span><a class="btn btn-ghost" data-email-link href="mailto:pm9support@gmail.com"><span class="en-inline">Email PM9 support</span><span class="fa-inline">ارسال ایمیل به پشتیبانی</span></a></article>
           <article class="contact-card"><div class="iconbox">➤</div><h3><span class="en-inline">Download & release updates</span><span class="fa-inline">دانلود و اطلاع از نسخه‌های جدید</span></h3><p><span class="en-inline">Download PM9 and follow release announcements from the official Telegram channel.</span><span class="fa-inline">برای دریافت فایل اکسپرت و دنبال‌کردن اطلاعیه‌های انتشار نسخه‌های جدید، از کانال رسمی تلگرام استفاده کنید.</span></p><a class="btn btn-primary is-disabled" data-telegram-link href="#contact" target="_blank" rel="noopener"><span class="en-inline">Open PM9 Telegram channel</span><span class="fa-inline">ورود به کانال تلگرام PM9</span></a><div class="pricing-contact-note" data-telegram-pending><span class="en-inline">Telegram link will be added in the Admin panel.</span><span class="fa-inline">لینک تلگرام را در پنل مدیریت وارد کنید.</span></div></article>
         </div>
-        <div class="trial-box"><div><h3><span class="en-inline">Remember: the free 3-day trial is for demo accounts.</span><span class="fa-inline">یادتان باشد: تست رایگان سه‌روزه مخصوص حساب دمو است.</span></h3><p><span class="en-inline">A real account requires a valid paid license. PM9 is a management tool, not a strategy or profit guarantee.</span><span class="fa-inline">حساب واقعی به لایسنس معتبر نیاز دارد. PM9 ابزار مدیریت معاملات است، نه استراتژی معاملاتی یا تضمین سود.</span></p></div><a class="btn btn-ghost" href="#pricing"><span class="en-inline">View license options</span><span class="fa-inline">مشاهده پلن‌های لایسنس</span></a></div>
+        <div class="trial-box"><div><h3><span class="en-inline">Remember: the free 14-day trial is for demo accounts.</span><span class="fa-inline">یادتان باشد: تست رایگان دوهفته‌ای مخصوص حساب دمو است.</span></h3><p><span class="en-inline">A real account requires a valid paid license. PM9 is a management tool, not a strategy or profit guarantee.</span><span class="fa-inline">حساب واقعی به لایسنس معتبر نیاز دارد. PM9 ابزار مدیریت معاملات است، نه استراتژی معاملاتی یا تضمین سود.</span></p></div><a class="btn btn-ghost" href="#pricing"><span class="en-inline">View license options</span><span class="fa-inline">مشاهده پلن‌های لایسنس</span></a></div>
       </div>
     </section>
 
@@ -733,7 +807,7 @@
         <div class="final-cta">
           <div class="kicker"><span class="en-inline">MAKE YOUR WORKFLOW YOURS</span><span class="fa-inline">مدیریت معاملات، به سبک خودتان</span></div>
           <h2><span class="en-inline">Less chart clutter. More control over your trading workflow.</span><span class="fa-inline">چارت منظم‌تر؛ کنترل بیشتر بر فرایند مدیریت معاملات.</span></h2>
-          <p><span class="en-inline">Explore PM9 Trade Manager v<span class="version-value" data-site-version>19.41</span> with the 3-day demo trial, then contact support for license information.</span><span class="fa-inline">امکانات PM9 Trade Manager نسخهٔ <span class="version-value" data-site-version>19.41</span> را با تست سه‌روزهٔ دمو بررسی کنید و برای اطلاعات لایسنس با پشتیبانی در ارتباط باشید.</span></p>
+          <p><span class="en-inline">Explore PM9 Trade Manager v<span class="version-value" data-site-version>19.41</span> with the 14-day demo trial, then contact support for license information.</span><span class="fa-inline">امکانات PM9 Trade Manager نسخهٔ <span class="version-value" data-site-version>19.41</span> را با تست دوهفته‌ایٔ دمو بررسی کنید و برای اطلاعات لایسنس با پشتیبانی در ارتباط باشید.</span></p>
           <div class="final-actions">
             <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Explore the free trial</span><span class="fa-inline">مشاهده روش تست رایگان</span></a>
             <a class="btn btn-ghost" data-email-link href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20Purchase%20Enquiry"><span class="en-inline">pm9support@gmail.com</span><span class="fa-inline">ارتباط برای خرید لایسنس</span></a>
