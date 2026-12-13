@@ -4,14 +4,12 @@
   "telegramUrl": "https://t.me/pm9trader",
   "pricing": {
     "en": {
-      "lifetime": 199,
-      "annualWas": 129,
-      "annual": 89,
-      "monthly": 12
+      "lifetime": 349,
+      "annual": 149,
+      "monthly": 19
     },
     "fa": {
       "lifetime": "",
-      "annualWas": "",
       "annual": "",
       "monthly": ""
     }
