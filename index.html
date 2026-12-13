@@ -318,8 +318,6 @@
     .price-card.featured:hover{transform:translateY(-12px)}
     .price-icon{width:54px;height:54px;margin:0 0 16px;border-radius:17px;display:grid;place-items:center;font-size:29px;font-weight:800;color:#b9e3ff;background:linear-gradient(145deg,rgba(69,185,255,.22),rgba(69,185,255,.055));border:1px solid rgba(101,190,255,.24);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
     .price-card.featured .price-icon{color:#d5f8ff;background:linear-gradient(145deg,rgba(59,207,190,.24),rgba(69,185,255,.1));border-color:rgba(94,222,215,.38)}
-    .popular-badge{position:absolute;top:18px;right:18px;padding:6px 10px;border-radius:99px;background:linear-gradient(100deg,#75d9c2,#7dc7ff);color:#06203a;font-size:9px;letter-spacing:.07em;font-weight:900}
-    body.is-fa .popular-badge{right:auto;left:18px;letter-spacing:0;font-size:10px}
     .price-label{font-size:11px;letter-spacing:.16em}
     .price-card h3{font-size:22px;margin-top:10px}
     .price-sub{font-size:13px;min-height:38px}
@@ -417,7 +415,7 @@
     body.is-light .footer-top{border-bottom-color:rgba(42,91,145,.14)}body.is-light .footbrand{color:#193a5b}
     @media(max-width:1100px){.navlinks{display:none;position:absolute;left:18px;right:18px;top:calc(100% + 8px);padding:13px;border:1px solid var(--line);border-radius:15px;background:#102039;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:11px 10px;border-bottom:1px solid rgba(255,255,255,.07);font-size:14px}.navlinks a:last-child{border:0}.menuBtn{display:grid;place-items:center}.navright{width:182px;min-width:182px;flex:0 0 182px}.navright>.btn{display:none}body.is-light .navlinks{background:#f8fbff}body:not(.is-fa) .navlinks{direction:ltr!important}body.is-fa .navlinks{direction:rtl!important}}
     @media(max-width:780px){.nav{height:68px}.navright{width:182px;min-width:182px;flex:0 0 182px}.payment-heading{grid-template-columns:auto 1fr;gap:13px}.crypto-chip{grid-column:1/-1;justify-self:start;margin-inline-start:75px}.payment-steps{grid-template-columns:1fr}.payment-step{padding:16px}.payment-secure-note{width:100%;margin-inline-start:0}.price-card.featured{transform:none}.price-card.featured:hover{transform:translateY(-4px)}}
-    @media(max-width:520px){.navright{width:178px;min-width:178px;flex-basis:178px;gap:7px}.langbtn{width:76px;min-width:76px;flex-basis:76px;padding:8px 6px}.themeBtn{width:40px;flex-basis:40px}.menuBtn{width:40px}.payment-shell{padding:20px 16px}.payment-heading{grid-template-columns:1fr;gap:10px}.payment-emblem{width:50px;height:50px;font-size:28px;border-radius:15px}.crypto-chip{margin-inline-start:0}.payment-heading p{font-size:14px}.payment-step p{font-size:13px}.price-now strong{font-size:35px}.price-card{padding:24px 20px}.popular-badge{top:15px;right:15px}body.is-fa .popular-badge{left:15px}.back-to-top{bottom:15px;right:15px}body.is-fa .back-to-top{left:15px}}
+    @media(max-width:520px){.navright{width:178px;min-width:178px;flex-basis:178px;gap:7px}.langbtn{width:76px;min-width:76px;flex-basis:76px;padding:8px 6px}.themeBtn{width:40px;flex-basis:40px}.menuBtn{width:40px}.payment-shell{padding:20px 16px}.payment-heading{grid-template-columns:1fr;gap:10px}.payment-emblem{width:50px;height:50px;font-size:28px;border-radius:15px}.crypto-chip{margin-inline-start:0}.payment-heading p{font-size:14px}.payment-step p{font-size:13px}.price-now strong{font-size:35px}.price-card{padding:24px 20px}.back-to-top{bottom:15px;right:15px}body.is-fa .back-to-top{left:15px}}
 
 
     /* PM9 v19.46 visual refresh: new-tool showcase and update strip */
@@ -454,6 +452,76 @@
     body.is-fa .en-inline, body.is-fa .en-block { display: none !important; }
     body.is-fa .fa-inline { display: inline !important; }
     body.is-fa .fa-block { display: block !important; }
+
+
+    /* PM9 pricing cards: distinct, coordinated identities for each license. */
+    .price-card.lifetime-card{
+      border-color:rgba(105,174,235,.42);
+      background:radial-gradient(circle at 8% 0%,rgba(89,169,244,.19),transparent 42%),linear-gradient(155deg,#173b60 0%,#102b49 52%,#091a2d 100%);
+      box-shadow:0 18px 48px rgba(20,92,155,.16);
+    }
+    .price-card.lifetime-card:before{background:linear-gradient(90deg,#4c9fe8,#8bd9ff,#b6d9ff)}
+    .price-card.lifetime-card .price-icon{color:#c8ebff;background:linear-gradient(145deg,rgba(86,174,244,.25),rgba(86,174,244,.07));border-color:rgba(126,198,255,.35)}
+    .price-card.lifetime-card .price-label{color:#9ed8ff}
+    .price-card.lifetime-card .btn-ghost{border-color:rgba(126,198,255,.34);color:#c9eaff;background:rgba(55,131,197,.12)}
+    .price-card.lifetime-card .btn-ghost:hover{border-color:#91d6ff;color:#fff;background:rgba(55,131,197,.2)}
+
+    .price-card.annual-card,.price-card.annual-card.featured{
+      border:1px solid rgba(238,190,91,.76);
+      background:radial-gradient(circle at 88% 0%,rgba(255,209,111,.25),transparent 43%),linear-gradient(150deg,#574018 0%,#352b1d 47%,#1d1b19 100%);
+      box-shadow:0 22px 62px rgba(181,128,34,.2),inset 0 1px 0 rgba(255,231,173,.14);
+    }
+    .price-card.annual-card:before{height:4px;background:linear-gradient(90deg,#a56a1b,#f0c45f,#fff0b0,#d69b36);opacity:1}
+    .price-card.annual-card .price-icon{color:#ffe7a4;background:linear-gradient(145deg,rgba(246,194,83,.27),rgba(185,123,31,.1));border-color:rgba(246,204,111,.48);box-shadow:inset 0 1px 0 rgba(255,244,207,.14),0 8px 24px rgba(170,116,29,.12)}
+    .price-card.annual-card .price-label{color:#f1ca70}
+    .price-card.annual-card h3{color:#fff3d4}
+    .price-card.annual-card .price-sub{color:#dfc99e}
+    .price-card.annual-card .price-now strong{color:#fff5da;text-shadow:0 2px 18px rgba(255,205,105,.12)}
+    .price-card.annual-card .price-note{color:#d8c49c}
+    .price-card.annual-card li{color:#f0e2c6}
+    .price-card.annual-card li:before{color:#f2c65f}
+    .price-card.annual-card .btn-primary{background:linear-gradient(135deg,#ffe6a0 0%,#e8b94f 48%,#c88a2c 100%);color:#291b08;border:1px solid rgba(255,232,169,.7);box-shadow:0 10px 28px rgba(192,139,47,.23)}
+    .price-card.annual-card .btn-primary:hover{background:linear-gradient(135deg,#fff0bd,#f0c45f 50%,#d99a37);box-shadow:0 14px 34px rgba(192,139,47,.34)}
+    .price-card.annual-card:hover{border-color:rgba(255,220,132,.95);box-shadow:0 27px 68px rgba(181,128,34,.28),inset 0 1px 0 rgba(255,231,173,.18)}
+
+    .price-card.monthly-card{
+      border-color:rgba(65,205,173,.4);
+      background:radial-gradient(circle at 92% 0%,rgba(52,190,160,.17),transparent 43%),linear-gradient(155deg,#153f40 0%,#103334 52%,#091f27 100%);
+      box-shadow:0 18px 48px rgba(22,119,105,.14);
+    }
+    .price-card.monthly-card:before{background:linear-gradient(90deg,#269c87,#5bd9b7,#a5f2d5)}
+    .price-card.monthly-card .price-icon{color:#b9f4df;background:linear-gradient(145deg,rgba(54,199,164,.23),rgba(54,199,164,.06));border-color:rgba(95,223,187,.34)}
+    .price-card.monthly-card .price-label{color:#8ce5c7}
+    .price-card.monthly-card .btn-ghost{border-color:rgba(95,223,187,.32);color:#baf3df;background:rgba(37,156,128,.1)}
+    .price-card.monthly-card .btn-ghost:hover{border-color:#8be8c8;color:#fff;background:rgba(37,156,128,.19)}
+
+    /* Light theme equivalents keep the same three color identities and legibility. */
+    body.is-light .price-card.lifetime-card{background:radial-gradient(circle at 8% 0%,rgba(77,160,230,.12),transparent 42%),linear-gradient(155deg,#e1f1ff,#f5faff 75%);border-color:rgba(66,145,208,.42);box-shadow:0 16px 38px rgba(35,104,161,.1)}
+    body.is-light .price-card.lifetime-card .price-icon{color:#236da7;background:linear-gradient(145deg,rgba(86,174,244,.19),rgba(86,174,244,.05));border-color:rgba(66,145,208,.3)}
+    body.is-light .price-card.lifetime-card .price-label{color:#2877b4}
+    body.is-light .price-card.lifetime-card h3,body.is-light .price-card.lifetime-card .price-now strong{color:#173e62}
+    body.is-light .price-card.lifetime-card .price-sub,body.is-light .price-card.lifetime-card .price-note{color:#577692}
+    body.is-light .price-card.lifetime-card li{color:#365675}
+    body.is-light .price-card.lifetime-card .btn-ghost{color:#205d8e;border-color:rgba(54,128,187,.32);background:rgba(255,255,255,.72)}
+
+    body.is-light .price-card.annual-card,body.is-light .price-card.annual-card.featured{background:radial-gradient(circle at 88% 0%,rgba(246,193,78,.2),transparent 43%),linear-gradient(150deg,#fff0c7 0%,#fff8e7 56%,#f8edda 100%);border-color:rgba(191,137,43,.62);box-shadow:0 20px 46px rgba(169,119,34,.13),inset 0 1px 0 rgba(255,255,255,.9)}
+    body.is-light .price-card.annual-card .price-icon{color:#956416;background:linear-gradient(145deg,rgba(239,185,69,.28),rgba(204,147,44,.08));border-color:rgba(191,137,43,.38)}
+    body.is-light .price-card.annual-card .price-label{color:#956416}
+    body.is-light .price-card.annual-card h3,body.is-light .price-card.annual-card .price-now strong{color:#55380e}
+    body.is-light .price-card.annual-card .price-sub,body.is-light .price-card.annual-card .price-note{color:#806331}
+    body.is-light .price-card.annual-card li{color:#5d4928}
+    body.is-light .price-card.annual-card li:before{color:#a46f17}
+    body.is-light .price-card.annual-card .btn-primary{background:linear-gradient(135deg,#d9a53f,#b8791d);color:#fffaf0;border-color:rgba(157,104,24,.5)}
+    body.is-light .price-card.monthly-card{background:radial-gradient(circle at 92% 0%,rgba(52,190,160,.13),transparent 43%),linear-gradient(155deg,#ddf7ef,#f4fffb 76%);border-color:rgba(51,157,133,.4);box-shadow:0 16px 38px rgba(29,125,106,.09)}
+    body.is-light .price-card.monthly-card .price-icon{color:#16765f;background:linear-gradient(145deg,rgba(54,199,164,.18),rgba(54,199,164,.05));border-color:rgba(51,157,133,.3)}
+    body.is-light .price-card.monthly-card .price-label{color:#16765f}
+    body.is-light .price-card.monthly-card h3,body.is-light .price-card.monthly-card .price-now strong{color:#154f45}
+    body.is-light .price-card.monthly-card .price-sub,body.is-light .price-card.monthly-card .price-note{color:#527c73}
+    body.is-light .price-card.monthly-card li{color:#345f57}
+    body.is-light .price-card.monthly-card .btn-ghost{color:#176b59;border-color:rgba(51,157,133,.3);background:rgba(255,255,255,.72)}
+
+    @media(max-width:780px){.price-card.annual-card.featured{transform:none}.price-card.annual-card.featured:hover{transform:translateY(-4px)}}
+
 </style>
 </head>
 <body>
@@ -778,9 +846,9 @@
           <p><span class="en-inline">Three license durations. Contact support to arrange purchase and activation.</span><span class="fa-inline">سه بازه اعتبار لایسنس. برای خرید و فعال‌سازی با پشتیبانی تماس بگیرید.</span></p>
         </div>
         <div class="pricing-grid">
-          <article class="price-card"><div class="price-icon" aria-hidden="true">∞</div><div class="price-label"><span class="en-inline">LIFETIME</span><span class="fa-inline">لایف‌تایم</span></div><h3><span class="en-inline">Lifetime License</span><span class="fa-inline">لایسنس مادام‌العمر</span></h3><div class="price-sub"><span class="en-inline">One-time payment</span><span class="fa-inline">پرداخت یک‌باره</span></div><div class="price-now"><strong data-price-value="lifetime">$349</strong><small data-price-unit></small></div><div class="price-note"><span class="en-inline">No annual renewal.</span><span class="fa-inline">بدون نیاز به تمدید سالانه.</span></div><ul><li><span class="en-inline">Permanent license validity</span><span class="fa-inline">اعتبار نامحدود لایسنس</span></li><li><span class="en-inline">PM9 trade-management tools</span><span class="fa-inline">دسترسی به ابزارهای مدیریت PM9</span></li><li><span class="en-inline">Device / account / broker-server binding</span><span class="fa-inline">اتصال لایسنس به دستگاه، حساب و سرور بروکر</span></li></ul><a class="btn btn-ghost" data-purchase-link href="mailto:pm9support@gmail.com?subject=PM9%20Lifetime%20License"><span class="en-inline">Contact to purchase</span><span class="fa-inline">تماس برای خرید</span></a></article>
-          <article class="price-card featured"><div class="popular-badge"><span class="en-inline">MOST POPULAR</span><span class="fa-inline">پیشنهاد ویژه</span></div><div class="price-icon" aria-hidden="true">◆</div><div class="price-label"><span class="en-inline">ANNUAL LICENSE</span><span class="fa-inline">لایسنس سالانه</span></div><h3><span class="en-inline">Annual License</span><span class="fa-inline">لایسنس سالانه</span></h3><div class="price-sub"><span class="en-inline">12 months of access</span><span class="fa-inline">۱۲ ماه اعتبار</span></div><div class="price-now"><strong data-price-value="annual">$149</strong><small data-price-unit></small></div><div class="price-note"><span class="en-inline">Billed once for 12 months of access.</span><span class="fa-inline">پرداخت یک‌باره برای ۱۲ ماه دسترسی.</span></div><ul><li><span class="en-inline">12-month license validity</span><span class="fa-inline">اعتبار ۱۲ ماهه لایسنس</span></li><li><span class="en-inline">Full PM9 feature access</span><span class="fa-inline">دسترسی کامل به امکانات PM9</span></li><li><span class="en-inline">Renew when the term ends</span><span class="fa-inline">امکان تمدید پس از پایان اعتبار</span></li></ul><a class="btn btn-primary" data-purchase-link href="mailto:pm9support@gmail.com?subject=PM9%20Annual%20License"><span class="en-inline">Choose Annual License</span><span class="fa-inline">انتخاب پلن یک‌ساله</span></a></article>
-          <article class="price-card"><div class="price-icon" aria-hidden="true">◷</div><div class="price-label"><span class="en-inline">MONTHLY</span><span class="fa-inline">ماهانه</span></div><h3><span class="en-inline">1-month license</span><span class="fa-inline">لایسنس یک‌ماهه</span></h3><div class="price-sub"><span class="en-inline">A shorter commitment</span><span class="fa-inline">تعهد کوتاه‌مدت‌تر</span></div><div class="price-now"><strong data-price-value="monthly">$19</strong><small data-price-unit></small></div><div class="price-note"><span class="en-inline">Valid for one month.</span><span class="fa-inline">دارای اعتبار یک ماهه.</span></div><ul><li><span class="en-inline">1-month license validity</span><span class="fa-inline">اعتبار یک‌ماهه لایسنس</span></li><li><span class="en-inline">Full PM9 feature access</span><span class="fa-inline">دسترسی کامل به امکانات PM9</span></li><li><span class="en-inline">Renew monthly as needed</span><span class="fa-inline">تمدید ماهانه در صورت نیاز</span></li></ul><a class="btn btn-ghost" data-purchase-link href="mailto:pm9support@gmail.com?subject=PM9%20Monthly%20License"><span class="en-inline">Choose monthly</span><span class="fa-inline">انتخاب پلن ماهانه</span></a></article>
+          <article class="price-card lifetime-card"><div class="price-icon" aria-hidden="true">∞</div><div class="price-label"><span class="en-inline">LIFETIME</span><span class="fa-inline">لایف‌تایم</span></div><h3><span class="en-inline">Lifetime License</span><span class="fa-inline">لایسنس مادام‌العمر</span></h3><div class="price-sub"><span class="en-inline">One-time payment</span><span class="fa-inline">پرداخت یک‌باره</span></div><div class="price-now"><strong data-price-value="lifetime">$349</strong><small data-price-unit></small></div><div class="price-note"><span class="en-inline">No annual renewal.</span><span class="fa-inline">بدون نیاز به تمدید سالانه.</span></div><ul><li><span class="en-inline">Permanent license validity</span><span class="fa-inline">اعتبار نامحدود لایسنس</span></li><li><span class="en-inline">PM9 trade-management tools</span><span class="fa-inline">دسترسی به ابزارهای مدیریت PM9</span></li><li><span class="en-inline">Device / account / broker-server binding</span><span class="fa-inline">اتصال لایسنس به دستگاه، حساب و سرور بروکر</span></li></ul><a class="btn btn-ghost" data-purchase-link href="mailto:pm9support@gmail.com?subject=PM9%20Lifetime%20License"><span class="en-inline">Contact to purchase</span><span class="fa-inline">تماس برای خرید</span></a></article>
+          <article class="price-card featured annual-card"><div class="price-icon" aria-hidden="true">◆</div><div class="price-label"><span class="en-inline">ANNUAL LICENSE</span><span class="fa-inline">لایسنس سالانه</span></div><h3><span class="en-inline">Annual License</span><span class="fa-inline">لایسنس سالانه</span></h3><div class="price-sub"><span class="en-inline">12 months of access</span><span class="fa-inline">۱۲ ماه اعتبار</span></div><div class="price-now"><strong data-price-value="annual">$149</strong><small data-price-unit></small></div><div class="price-note"><span class="en-inline">Billed once for 12 months of access.</span><span class="fa-inline">پرداخت یک‌باره برای ۱۲ ماه دسترسی.</span></div><ul><li><span class="en-inline">12-month license validity</span><span class="fa-inline">اعتبار ۱۲ ماهه لایسنس</span></li><li><span class="en-inline">Full PM9 feature access</span><span class="fa-inline">دسترسی کامل به امکانات PM9</span></li><li><span class="en-inline">Renew when the term ends</span><span class="fa-inline">امکان تمدید پس از پایان اعتبار</span></li></ul><a class="btn btn-primary" data-purchase-link href="mailto:pm9support@gmail.com?subject=PM9%20Annual%20License"><span class="en-inline">Choose Annual License</span><span class="fa-inline">انتخاب پلن یک‌ساله</span></a></article>
+          <article class="price-card monthly-card"><div class="price-icon" aria-hidden="true">◷</div><div class="price-label"><span class="en-inline">MONTHLY</span><span class="fa-inline">ماهانه</span></div><h3><span class="en-inline">1-month license</span><span class="fa-inline">لایسنس یک‌ماهه</span></h3><div class="price-sub"><span class="en-inline">A shorter commitment</span><span class="fa-inline">تعهد کوتاه‌مدت‌تر</span></div><div class="price-now"><strong data-price-value="monthly">$19</strong><small data-price-unit></small></div><div class="price-note"><span class="en-inline">Valid for one month.</span><span class="fa-inline">دارای اعتبار یک ماهه.</span></div><ul><li><span class="en-inline">1-month license validity</span><span class="fa-inline">اعتبار یک‌ماهه لایسنس</span></li><li><span class="en-inline">Full PM9 feature access</span><span class="fa-inline">دسترسی کامل به امکانات PM9</span></li><li><span class="en-inline">Renew monthly as needed</span><span class="fa-inline">تمدید ماهانه در صورت نیاز</span></li></ul><a class="btn btn-ghost" data-purchase-link href="mailto:pm9support@gmail.com?subject=PM9%20Monthly%20License"><span class="en-inline">Choose monthly</span><span class="fa-inline">انتخاب پلن ماهانه</span></a></article>
         </div>
         <p class="pricing-disclaimer"><span class="en-inline">Prices are displayed in USD in English. Persian prices use Toman values entered in the Admin panel. License activation is issued after purchase confirmation; no online checkout is processed on this page.</span><span class="fa-inline">قیمت‌های انگلیسی به دلار نمایش داده می‌شوند. قیمت‌های فارسی از مقادیر تومانی واردشده در پنل مدیریت استفاده می‌کنند. فعال‌سازی پس از تأیید خرید انجام می‌شود و پرداخت آنلاین در این صفحه انجام نمی‌گیرد.</span></p>
       </div>
