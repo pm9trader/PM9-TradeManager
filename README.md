@@ -54,3 +54,4 @@ Visit our landing page for a complete overview of PM9 features and licensing opt
 **PM9 Trade Manager – Advanced Position Management for MetaTrader 5.**
 
 *Trading involves financial risk. PM9 is a trade management utility and does not guarantee trading profits or compliance with every prop firm's rules.*
+<!-- refresh pages deployment -->
