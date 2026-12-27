@@ -1,17 +1,23 @@
 {
-  "version": "20.06",
+  "version": "20.15",
   "contactEmail": "pm9support@gmail.com",
   "telegramUrl": "https://t.me/pm9trader",
   "pricing": {
     "en": {
       "lifetime": 349,
       "annual": 149,
-      "monthly": 19
+      "monthly": 19,
+      "lifetimeOriginal": "",
+      "annualOriginal": "",
+      "monthlyOriginal": ""
     },
     "fa": {
-      "lifetime": "",
-      "annual": "",
-      "monthly": ""
+      "lifetime": 29,
+      "annual": 17,
+      "monthly": 6,
+      "lifetimeOriginal": 58,
+      "annualOriginal": 29,
+      "monthlyOriginal": ""
     }
   },
   "payment": {
@@ -38,7 +44,7 @@
       "step2": "پرداخت را انجام دهید و لینک تراکنش (TXID) را برای ما ارسال کنید.",
       "step3Title": "دریافت لایسنس",
       "step3": "پس از تأیید پرداخت، لایسنس شما صادر و از طریق ایمیل ارسال می‌شود.",
-      "contactLabel": "تماس:",
+      "contactLabel": "راه ارتباطی:فقط از طریق ایمیل",
       "secureNote": "لایسنس پس از تأیید پرداخت صادر می‌شود."
     }
   }
