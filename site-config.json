@@ -2,6 +2,11 @@
   "version": "20.15",
   "contactEmail": "pm9support@gmail.com",
   "telegramUrl": "https://t.me/pm9trader",
+  "socialLinks": {
+    "instagramUrl": "https://instagram.com/pm9trader",
+    "youtubeUrl": "",
+    "xUrl": ""
+  },
   "pricing": {
     "monthly": 19,
     "monthlyOriginal": "",
