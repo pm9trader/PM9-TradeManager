@@ -8,12 +8,12 @@
     "xUrl": ""
   },
   "pricing": {
-    "monthly": 19,
-    "monthlyOriginal": "",
-    "annual": 149,
-    "annualOriginal": "",
-    "lifetime": 349,
-    "lifetimeOriginal": ""
+    "monthly": 12,
+    "monthlyOriginal": 19,
+    "annual": 79,
+    "annualOriginal": 119,
+    "lifetime": 149,
+    "lifetimeOriginal": 199
   },
   "payment": {
     "title": "Crypto Payments & License Activation",
