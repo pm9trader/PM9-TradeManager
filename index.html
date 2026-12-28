@@ -225,6 +225,20 @@
     .footer-top{display:flex;justify-content:space-between;gap:20px;align-items:center;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.07)}
     .footbrand{display:flex;align-items:center;gap:10px;color:#dbe7f1;font-weight:800;letter-spacing:.08em}
     .footbrand .brandmark{width:30px;height:30px;border-radius:9px;font-size:13px}
+
+    .pm9-socials{display:flex;align-items:center;gap:9px;flex-wrap:wrap;min-width:0}
+    .pm9-socials[hidden],.pm9-socials a[hidden]{display:none!important}
+    .pm9-socials .pm9-social-label{font-size:11px;font-weight:750;color:#9eb4cb;margin-inline-end:3px}
+    .pm9-socials a{width:36px;height:36px;display:grid;place-items:center;border:1px solid rgba(139,185,225,.2);border-radius:11px;background:rgba(255,255,255,.035);color:#c6d9eb;transition:transform .18s,border-color .18s,color .18s,background .18s}
+    .pm9-socials a:hover{transform:translateY(-2px);border-color:rgba(69,185,255,.55);color:#78c8ff;background:rgba(69,185,255,.08)}
+    .pm9-socials a svg{display:block;width:17px;height:17px}
+    .pm9-socials-hero{margin-top:19px}
+    .pm9-socials-footer{justify-content:flex-end}
+    body.is-light .pm9-socials .pm9-social-label{color:#607991}
+    body.is-light .pm9-socials a{background:#f3f8fd;border-color:rgba(42,91,145,.18);color:#315c83}
+    body.is-light .pm9-socials a:hover{background:#e8f4ff;color:#126fb0;border-color:rgba(18,111,176,.4)}
+    @media(max-width:650px){.pm9-socials-footer{justify-content:flex-start}.footer-top{align-items:flex-start;flex-direction:column}.pm9-socials-hero{gap:8px}.pm9-socials a{width:34px;height:34px}}
+
     .footer-links{display:flex;gap:18px;flex-wrap:wrap}
     .footer-links a:hover{color:var(--mint)}
     .fineprint{padding-top:17px;line-height:1.9;color:#687f96;max-width:980px}
@@ -575,6 +589,13 @@
 <a class="btn btn-primary" href="#contact-support">Start the 14-day demo trial<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <a class="btn btn-ghost" data-email-link="" href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20License%20Enquiry">Ask about a license</a>
 </div>
+<div class="pm9-socials pm9-socials-hero" data-social-group hidden aria-label="PM9 social media">
+<span class="pm9-social-label">Follow PM9</span>
+<a data-social-link="instagram" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+<a data-social-link="youtube" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.2 7.1a3 3 0 0 0-2.1-2.1C19.2 4.5 12 4.5 12 4.5s-7.2 0-9.1.5A3 3 0 0 0 .8 7.1 31 31 0 0 0 .3 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.1c1.9.5 9.1.5 9.1.5s7.2 0 9.1-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+<a data-social-link="telegram" aria-label="Telegram" title="Telegram" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 4.2 18.5 20c-.2 1.1-.8 1.4-1.7.9l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 9-8.1c.4-.4-.1-.6-.6-.2L6.4 14 1.7 12.5c-1-.3-1-1 .2-1.5L20.2 3.8c.9-.3 1.8.2 1.6.4Z"/></svg></a>
+<a data-social-link="x" aria-label="X" title="X" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></a>
+</div>
 <div class="microtrust">
 <span><b class="check">✓</b>English interface</span>
 <span><b class="check">✓</b>5 customizable themes</span>
@@ -893,6 +914,13 @@ PM9 TradeManager interface · v<span class="version-value" data-site-version="">
 <div class="wrap">
 <div class="footer-top">
 <a class="footbrand" href="#home"><span class="brandmark">P9</span> PM9 TRADE MANAGER</a>
+<div class="pm9-socials pm9-socials-footer" data-social-group hidden aria-label="PM9 social media">
+<span class="pm9-social-label">Follow PM9</span>
+<a data-social-link="instagram" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+<a data-social-link="youtube" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.2 7.1a3 3 0 0 0-2.1-2.1C19.2 4.5 12 4.5 12 4.5s-7.2 0-9.1.5A3 3 0 0 0 .8 7.1 31 31 0 0 0 .3 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.1c1.9.5 9.1.5 9.1.5s7.2 0 9.1-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+<a data-social-link="telegram" aria-label="Telegram" title="Telegram" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 4.2 18.5 20c-.2 1.1-.8 1.4-1.7.9l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 9-8.1c.4-.4-.1-.6-.6-.2L6.4 14 1.7 12.5c-1-.3-1-1 .2-1.5L20.2 3.8c.9-.3 1.8.2 1.6.4Z"/></svg></a>
+<a data-social-link="x" aria-label="X" title="X" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></a>
+</div>
 </div>
 <div class="fineprint"><strong>Risk disclosure:</strong> PM9 is a trade-management utility, not an investment service or a trading strategy. It does not guarantee profits, prevent losses or guarantee compliance with any broker or proprietary trading firm's rules. Trading involves significant risk. You are responsible for order settings, position sizing and monitoring your account. Broker execution, symbol specifications, slippage and terminal permissions may affect results.</div>
 <div class="fineprint">© <span id="year"></span> PM9 Trade Manager · v<span class="version-value" data-site-version="">19.41</span> · All rights reserved.</div>
@@ -916,6 +944,7 @@ PM9 TradeManager interface · v<span class="version-value" data-site-version="">
     version: '19.41',
     contactEmail: 'pm9support@gmail.com',
     telegramUrl: '',
+    socialLinks: {instagramUrl:'', youtubeUrl:'', xUrl:''},
     pricing: {"monthly": 19, "monthlyOriginal": "", "annual": 149, "annualOriginal": "", "lifetime": 349, "lifetimeOriginal": ""},
     payment: {"title": "Crypto Payments & License Activation", "intro": "Payment for your PM9 Trade Manager license is accepted via cryptocurrency, including USDT (Tether).", "stepsLabel": "To purchase a license:", "step1Title": "Send your license details", "step1": "Email us your Hardware ID and the required information displayed on the License page of the software.", "step2Title": "Complete the payment", "step2": "Complete the payment and send us the transaction link (TXID).", "step3Title": "Receive your license", "step3": "After verifying your payment, we will generate and send your license.", "contactLabel": "Contact:", "secureNote": "License is issued after payment verification."}
   };
@@ -927,6 +956,10 @@ PM9 TradeManager interface · v<span class="version-value" data-site-version="">
     if (typeof incoming.version === 'string' && incoming.version.trim()) result.version = incoming.version.trim();
     if (typeof incoming.contactEmail === 'string') result.contactEmail = incoming.contactEmail.trim();
     if (typeof incoming.telegramUrl === 'string') result.telegramUrl = incoming.telegramUrl.trim();
+    const incomingSocialLinks = incoming.socialLinks && typeof incoming.socialLinks === 'object' ? incoming.socialLinks : {};
+    for (const key of ['instagramUrl','youtubeUrl','xUrl']) {
+      if (typeof incomingSocialLinks[key] === 'string') result.socialLinks[key] = incomingSocialLinks[key].trim();
+    }
     const incomingPricing = incoming.pricing && (incoming.pricing[LANG] || incoming.pricing);
     if (incomingPricing && typeof incomingPricing === 'object') {
       for (const key of ['monthly','annual','lifetime']) {
@@ -1029,6 +1062,43 @@ PM9 TradeManager interface · v<span class="version-value" data-site-version="">
     });
   }
 
+  function normalizeSocialUrl(value) {
+    const raw = String(value || '').trim();
+    if (!raw) return '';
+    try {
+      const candidate = /^[a-z][a-z0-9+.-]*:\/\//i.test(raw) ? raw : 'https://' + raw;
+      const url = new URL(candidate);
+      if (url.protocol !== 'https:' || !url.hostname || url.username || url.password) return '';
+      return url.href;
+    } catch (_) { return ''; }
+  }
+
+  function applySocialLinks() {
+    const links = {
+      instagram: siteConfig.socialLinks && siteConfig.socialLinks.instagramUrl,
+      youtube: siteConfig.socialLinks && siteConfig.socialLinks.youtubeUrl,
+      telegram: siteConfig.telegramUrl,
+      x: siteConfig.socialLinks && siteConfig.socialLinks.xUrl
+    };
+    document.querySelectorAll('[data-social-group]').forEach(group => {
+      let visible = 0;
+      group.querySelectorAll('[data-social-link]').forEach(anchor => {
+        const key = anchor.getAttribute('data-social-link');
+        const href = normalizeSocialUrl(links[key]);
+        anchor.hidden = !href;
+        if (href) {
+          anchor.href = href;
+          anchor.target = '_blank';
+          anchor.rel = 'noopener noreferrer';
+          visible += 1;
+        } else {
+          anchor.removeAttribute('href');
+        }
+      });
+      group.hidden = visible === 0;
+    });
+  }
+
   function applySiteConfig() {
     document.querySelectorAll('[data-site-version]').forEach(el => el.textContent = siteConfig.version);
     const email = siteConfig.contactEmail || '';
@@ -1068,6 +1138,7 @@ PM9 TradeManager interface · v<span class="version-value" data-site-version="">
       contactGrid.hidden = visibleCards === 0;
       contactGrid.classList.toggle('is-single', visibleCards === 1);
     }
+    applySocialLinks();
     renderPrices();
     applyPurchaseLinks(email);
     applyPaymentCopy();
