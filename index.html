@@ -1,19 +1,20 @@
-<!doctype html>
-<html lang="en" dir="ltr">
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071226">
-  <link rel="icon" type="image/png" sizes="256x256" href="data:image/png;base64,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">
-  <link rel="apple-touch-icon" href="data:image/png;base64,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">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css">
-  <meta name="pm9-landing-build" content="v19.57-usd-pricing-discounts-five-accounts">
-  <meta name="description" content="PM9 TradeManager for MetaTrader 5: position management, previous-day high/low levels, quick pip-based SL/TP adjustment, profit-triggered automatic SL/TP, configurable limits and detailed reports.">
-  <title>PM9 TradeManager v19.41 — MT5 Trade Management</title>
-  <!-- Umami analytics: dashboard access remains private to authorized Umami account users. -->
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="e2a4022a-028c-4fff-97fd-81e599294bb8" data-domains="pm9trader.github.io"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#071226" name="theme-color"/>
+<link href="data:image/png;base64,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" rel="icon" sizes="256x256" type="image/png"/>
+<link href="data:image/png;base64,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" rel="apple-touch-icon"/>
+<link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css"/>
+<meta content="v19.58-english-standalone" name="pm9-landing-build"/>
+<meta content="PM9 TradeManager v19.41 for MetaTrader 5: position management, previous-day high/low levels, quick pip-based SL/TP adjustment, profit-triggered automatic SL/TP, configurable limits and detailed reports." name="description"/>
+<title>PM9 TradeManager v19.41 — MT5 Trade Management</title>
+<!-- Umami analytics: dashboard access remains private to authorized Umami account users. -->
+<script data-domains="pm9trader.github.io" data-website-id="e2a4022a-028c-4fff-97fd-81e599294bb8" defer="" src="https://cloud.umami.is/script.js"></script>
+<style>
     :root{
       --bg:#071226;--bg2:#0b1830;--panel:#101f3a;--panel2:#142747;--line:rgba(112,160,226,.18);
       --text:#eff6ff;--muted:#a2b5cf;--soft:#cbd9eb;--mint:#45b9ff;--mint2:#1686e7;--blue:#8db8ff;
@@ -535,683 +536,595 @@
 </style>
 </head>
 <body>
-  <div class="ambient" id="page-top" aria-hidden="true"></div>
-  <div class="topline"><span class="dot"></span><span class="en-inline">PM9 TRADE MANAGER</span><span class="fa-inline">PM9 ترید منیجر</span><span>·</span><span>VERSION <span class="version-value" data-site-version>19.41</span></span><span>·</span><span class="en-inline">BUILT FOR METATRADER 5</span><span class="fa-inline">ویژه متاتریدر ۵</span></div>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="PM9 Trade Manager home">
-        <span class="brandmark">P9</span><span class="brandname">PM9 <small>TRADE MANAGER</small></span>
-      </a>
-      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-        <a href="#home"><span class="en-inline">Home</span><span class="fa-inline">خانه</span></a>
-        <a href="#screenshots"><span class="en-inline">Showcase</span><span class="fa-inline">نمایش</span></a>
-        <a href="#new-tools"><span class="en-inline">New tools</span><span class="fa-inline">ابزارهای جدید</span></a>
-        <a href="#features"><span class="en-inline">Tools</span><span class="fa-inline">امکانات</span></a>
-        <a href="#position-tools"><span class="en-inline">Positions</span><span class="fa-inline">پوزیشن‌ها</span></a>
-        <a href="#risk"><span class="en-inline">Prop guard</span><span class="fa-inline">محافظ پراپ</span></a>
-        <a href="#reports"><span class="en-inline">Reports</span><span class="fa-inline">گزارش‌ها</span></a>
-        <a href="#faq"><span class="en-inline">FAQ</span><span class="fa-inline">سؤالات</span></a>
-        <a href="#pricing"><span class="en-inline">Pricing</span><span class="fa-inline">قیمت‌ها</span></a>
-        <a href="#payment"><span class="en-inline">Payment</span><span class="fa-inline">پرداخت</span></a>
-      </nav>
-      <div class="navright">
-        <button class="langbtn" id="langToggle" type="button" aria-label="Switch to Persian">FA</button>
-        <button class="themeBtn" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">☼</button>
-        <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Try PM9 free</span><span class="fa-inline">شروع تست رایگان</span></a>
-        <button class="menuBtn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
-      </div>
-    </div>
-  </header>
+<div aria-hidden="true" class="ambient" id="page-top"></div>
+<div class="topline"><span class="dot"></span>PM9 TRADE MANAGER<span>·</span><span>VERSION <span class="version-value" data-site-version="">19.41</span></span><span>·</span>BUILT FOR METATRADER 5</div>
+<header>
+<div class="wrap nav">
+<a aria-label="PM9 Trade Manager home" class="brand" href="#home">
+<span class="brandmark">P9</span><span class="brandname">PM9 <small>TRADE MANAGER</small></span>
+</a>
+<nav aria-label="Main navigation" class="navlinks" id="navlinks">
+<a href="#home">Home</a>
+<a href="#screenshots">Showcase</a>
+<a href="#new-tools">New tools</a>
+<a href="#features">Tools</a>
+<a href="#position-tools">Positions</a>
+<a href="#risk">Prop guard</a>
+<a href="#reports">Reports</a>
+<a href="#faq">FAQ</a>
+<a href="#pricing">Pricing</a>
+<a href="#payment">Payment</a>
+</nav>
+<div class="navright">
 
-  <main id="home">
-    <div class="wrap hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span><span class="en-inline">A practical trade-management panel for MT5</span><span class="fa-inline">پنل کاربردی مدیریت معاملات در MT5</span></div>
-        <h1><span class="en-block">Trade management,<br><span class="gradient-text">right on your chart.</span></span><span class="fa-block">مدیریت معاملات،<br><span class="gradient-text">مستقیم روی چارت شما.</span></span></h1>
-        <div class="audience-line"><span class="en-inline">For scalpers, active traders and prop traders</span><span class="fa-inline">مناسب اسکالپرها، معامله‌گران فعال و تریدرهای پراپ</span></div>
-        <p><span class="en-inline">Manage open positions, place visual pending orders, monitor configurable limits and review trading performance — all from a flexible panel inside MetaTrader 5.</span><span class="fa-inline">پوزیشن‌های باز را مدیریت کنید، سفارش‌های معلق را به‌صورت بصری بسازید، محدودیت‌های قابل تنظیم را زیر نظر بگیرید و عملکرد معاملاتی را بررسی کنید؛ همه از طریق یک پنل شناور در متاتریدر ۵.</span></p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Start the 14-day demo trial</span><span class="fa-inline">شروع تست رایگان ۱۴ روزه</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn btn-ghost" data-email-link href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20License%20Enquiry"><span class="en-inline">Ask about a license</span><span class="fa-inline">سؤال درباره خرید لایسنس</span></a>
-        </div>
-        <div class="microtrust">
-          <span><b class="check">✓</b><span class="en-inline">English & Persian UI</span><span class="fa-inline">رابط فارسی و انگلیسی</span></span>
-          <span><b class="check">✓</b><span class="en-inline">5 customizable themes</span><span class="fa-inline">۵ تم قابل انتخاب</span></span>
-          <span><b class="check">✓</b><span class="en-inline">14-day demo trial</span><span class="fa-inline">۱۴ روز تست روی حساب دمو</span></span>
-        </div>
-      </div>
-      <div class="hero-art" aria-label="Actual PM9 TradeManager interface screenshot">
-        <div class="glow"></div>
-        <figure class="hero-screenshot">
-          <a class="shot-link" data-en-href="assets/PM9-Panel-English.webp" data-fa-href="assets/PM9-Panel-Persian.webp" href="assets/PM9-Panel-English.webp" target="_blank" rel="noopener">
-            <img class="language-shot" data-en-src="assets/PM9-Panel-English.webp" data-fa-src="assets/PM9-Panel-Persian.webp" src="assets/PM9-Panel-English.webp" alt="PM9 TradeManager panel screenshot" data-en-alt="PM9 TradeManager panel screenshot" data-fa-alt="تصویر پنل فارسی PM9 TradeManager" fetchpriority="high" decoding="async">
-          </a>
-          <figcaption>
-            <span class="en-inline">PM9 TradeManager interface · v</span><span class="fa-inline">محیط PM9 TradeManager · نسخه </span><span class="version-value" data-site-version>19.41</span>
-            <span class="shot-caption-pill">MT5 DESKTOP</span>
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-
-    <div class="trustbar"><div class="wrap trustgrid">
-      <div class="trustitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8m-4-4v4M7 9h4m-4 4h7"/></svg><span class="en-inline">MetaTrader 5 Expert Advisor</span><span class="fa-inline">اکسپرت متاتریدر ۵</span></div>
-      <div class="trustitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16M4 12h16M4 19h16"/><path d="M8 3v4m8 3v4m-8 3v4"/></svg><span class="en-inline">Floating, flexible panel</span><span class="fa-inline">پنل شناور و قابل تنظیم</span></div>
-      <div class="trustitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18m-8-9h16"/><circle cx="12" cy="12" r="9"/></svg><span class="en-inline">Manual control + smart checks</span><span class="fa-inline">کنترل دستی همراه با بررسی محدودیت‌ها</span></div>
-      <div class="trustitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h10l4 4v14H5z"/><path d="M15 3v5h5M8 13h8M8 17h8"/></svg><span class="en-inline">Detailed exportable reports</span><span class="fa-inline">گزارش‌های کامل و قابل خروجی</span></div>
-    </div></div>
-
-
-    <section id="screenshots" class="screenshot-section">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker"><span class="en-inline">INSIDE PM9</span><span class="fa-inline">نگاهی به محیط PM9</span></div>
-          <h2><span class="en-inline">See the tools as they appear in MT5.</span><span class="fa-inline">ابزارها را همان‌طور که در MT5 می‌بینید، بررسی کنید.</span></h2>
-          <p><span class="en-inline">A closer look at the panel, pending-order builder, statistics and trade reports.</span><span class="fa-inline">نمای نزدیک پنل مدیریت، سازنده سفارش معلق، آمار و گزارش معاملات.</span></p>
-        </div>
-        <div class="screenshot-grid">
-          <figure class="screenshot-card pending">
-            <div class="shot-stage">
-              <a class="shot-link" data-en-href="assets/PM9-Pending-English-Clean-2x.png" data-fa-href="assets/PM9-Pending-Persian-Clean-2x.png" href="assets/PM9-Pending-English-Clean-2x.png" target="_blank" rel="noopener">
-                <img class="language-shot" data-en-src="assets/PM9-Pending-English-Clean-2x.png" data-fa-src="assets/PM9-Pending-Persian-Clean-2x.png" src="assets/PM9-Pending-English-Clean-2x.png" alt="PM9 visual pending-order builder in English" data-en-alt="PM9 visual pending-order builder in English" data-fa-alt="ابزار بصری ساخت سفارش معلق در PM9 به زبان فارسی" loading="lazy" decoding="async">
-              </a>
-            </div>
-            <figcaption class="shot-info">
-              <div class="shot-kicker">01 · <span class="en-inline">VISUAL ORDER BUILDER</span><span class="fa-inline">سفارش‌گذاری بصری</span></div>
-              <h3><span class="en-inline">Build pending orders directly on the chart.</span><span class="fa-inline">سفارش معلق را مستقیماً روی چارت بسازید.</span></h3>
-              <p><span class="en-inline">Adjust Entry, SL and TP using the draggable chart markers. Review the estimated loss, profit and R/R before placing the order.</span><span class="fa-inline">سطوح ورود، حد ضرر و حد سود را با نشانگرهای قابل‌درگ جابه‌جا کنید و پیش از ثبت سفارش، برآورد ضرر، سود و نسبت R/R را ببینید.</span></p>
-              <a class="shot-zoom shot-link" data-en-href="assets/PM9-Pending-English-Clean-2x.png" data-fa-href="assets/PM9-Pending-Persian-Clean-2x.png" href="assets/PM9-Pending-English-Clean-2x.png" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
-            </figcaption>
-          </figure>
-          <figure class="screenshot-card">
-            <div class="shot-stage">
-              <a class="shot-link" data-en-href="assets/PM9-Statistics-English-Clean-2x.png" data-fa-href="assets/PM9-Statistics-Persian-Clean-2x.png" href="assets/PM9-Statistics-English-Clean-2x.png" target="_blank" rel="noopener">
-                <img class="language-shot" data-en-src="assets/PM9-Statistics-English-Clean-2x.png" data-fa-src="assets/PM9-Statistics-Persian-Clean-2x.png" src="assets/PM9-Statistics-English-Clean-2x.png" alt="PM9 trading statistics window in English" data-en-alt="PM9 trading statistics window in English" data-fa-alt="پنجره آمار معاملات PM9 به زبان فارسی" loading="lazy" decoding="async">
-              </a>
-            </div>
-            <figcaption class="shot-info">
-              <div class="shot-kicker">02 · <span class="en-inline">TRADING STATISTICS</span><span class="fa-inline">آمار معاملات</span></div>
-              <h3><span class="en-inline">Daily and full-history statistics.</span><span class="fa-inline">آمار روزانه و کل تاریخچه.</span></h3>
-              <p><span class="en-inline">Review trade count, wins and losses, win rate, net P/L, and the best and worst trades.</span><span class="fa-inline">تعداد معاملات، برد و باخت، درصد برد، سود و زیان خالص و بهترین و بدترین معامله را مرور کنید.</span></p>
-              <a class="shot-zoom shot-link" data-en-href="assets/PM9-Statistics-English-Clean-2x.png" data-fa-href="assets/PM9-Statistics-Persian-Clean-2x.png" href="assets/PM9-Statistics-English-Clean-2x.png" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
-            </figcaption>
-          </figure>
-          <figure class="screenshot-card">
-            <div class="shot-stage">
-              <a class="shot-link" data-en-href="assets/PM9-Report-English-Clean-2x.png" data-fa-href="assets/PM9-Report-Persian-Clean-2x.png" href="assets/PM9-Report-English-Clean-2x.png" target="_blank" rel="noopener">
-                <img class="language-shot" data-en-src="assets/PM9-Report-English-Clean-2x.png" data-fa-src="assets/PM9-Report-Persian-Clean-2x.png" src="assets/PM9-Report-English-Clean-2x.png" alt="PM9 detailed trade report in English" data-en-alt="PM9 detailed trade report in English" data-fa-alt="گزارش جزئی معاملات PM9 به زبان فارسی" loading="lazy" decoding="async">
-              </a>
-            </div>
-            <figcaption class="shot-info">
-              <div class="shot-kicker">03 · <span class="en-inline">DETAILED TRADE REPORT</span><span class="fa-inline">گزارش جزئی معاملات</span></div>
-              <h3><span class="en-inline">A structured review of your trading history.</span><span class="fa-inline">مروری ساختارمند بر تاریخچه معاملات.</span></h3>
-              <p><span class="en-inline">See entry and exit details, volume, net result, duration and exit reason in a browser-ready report.</span><span class="fa-inline">جزئیات ورود و خروج، حجم، نتیجه خالص، مدت معامله و دلیل خروج را در گزارشی قابل مشاهده در مرورگر ببینید.</span></p>
-              <a class="shot-zoom shot-link" data-en-href="assets/PM9-Report-English-Clean-2x.png" data-fa-href="assets/PM9-Report-Persian-Clean-2x.png" href="assets/PM9-Report-English-Clean-2x.png" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="new-tools" class="screenshot-section pm9-new-tools">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker"><span class="en-inline">THE LATEST IN PM9</span><span class="fa-inline">امکانات تازه PM9</span></div>
-          <h2><span class="en-inline">More market context. More control.</span><span class="fa-inline">دید بهتر از بازار؛ کنترل بیشتر</span></h2>
-          <p><span class="en-inline">Explore the built-in Trading Sessions panel and the Forex Factory economic calendar — both available directly from your PM9 workflow.</span><span class="fa-inline">پنل سشن‌های معاملاتی و تقویم اقتصادی فارکس فکتوری را مستقیماً در جریان کاری PM9 در اختیار داشته باشید.</span></p>
-        </div>
-        <div class="screenshot-grid pm9-new-grid">
-          <figure class="screenshot-card pm9-new-card">
-            <div class="shot-stage">
-              <a class="shot-link" data-en-href="assets/PM9-Sessions-English.webp" data-fa-href="assets/PM9-Sessions-Persian.webp" href="assets/PM9-Sessions-English.webp" target="_blank" rel="noopener">
-                <img class="language-shot" data-en-src="assets/PM9-Sessions-English.webp" data-fa-src="assets/PM9-Sessions-Persian.webp" src="assets/PM9-Sessions-English.webp" alt="PM9 Trading Sessions panel" data-en-alt="PM9 Trading Sessions panel in English" data-fa-alt="پنل سشن‌های معاملاتی PM9 به زبان فارسی" loading="lazy" decoding="async">
-              </a>
-            </div>
-            <figcaption class="shot-info">
-              <div class="shot-kicker">NEW · <span class="en-inline">TRADING SESSIONS</span><span class="fa-inline">سشن‌های معاملاتی</span></div>
-              <h3><span class="en-inline">Know which sessions are active.</span><span class="fa-inline">از وضعیت سشن‌های بازار باخبر باشید.</span></h3>
-              <p><span class="en-inline">Track Sydney, Tokyo, London and New York with live session times, remaining time and overlap information. Switch between system time and the available time display.</span><span class="fa-inline">وضعیت سیدنی، توکیو، لندن و نیویورک را همراه با ساعت زنده، زمان باقی‌مانده و هم‌پوشانی سشن‌ها دنبال کنید. نمایش زمان را نیز بین حالت‌های موجود تغییر دهید.</span></p>
-              <a class="shot-zoom shot-link" data-en-href="assets/PM9-Sessions-English.webp" data-fa-href="assets/PM9-Sessions-Persian.webp" href="assets/PM9-Sessions-English.webp" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
-            </figcaption>
-          </figure>
-          <figure class="screenshot-card pm9-new-card">
-            <div class="shot-stage">
-              <a class="shot-link" data-en-href="assets/PM9-ForexFactory-English.webp" data-fa-href="assets/PM9-ForexFactory-Persian.webp" href="assets/PM9-ForexFactory-English.webp" target="_blank" rel="noopener">
-                <img class="language-shot" data-en-src="assets/PM9-ForexFactory-English.webp" data-fa-src="assets/PM9-ForexFactory-Persian.webp" src="assets/PM9-ForexFactory-English.webp" alt="PM9 Forex Factory economic calendar" data-en-alt="Forex Factory economic calendar panel in English" data-fa-alt="پنل تقویم اقتصادی فارکس فکتوری به زبان فارسی" loading="lazy" decoding="async">
-              </a>
-            </div>
-            <figcaption class="shot-info">
-              <div class="shot-kicker">NEW · <span class="en-inline">FOREX FACTORY CALENDAR</span><span class="fa-inline">تقویم اقتصادی فارکس فکتوری</span></div>
-              <h3><span class="en-inline">Keep an eye on the day's economic events.</span><span class="fa-inline">اخبار و رویدادهای اقتصادی روز را دنبال کنید.</span></h3>
-              <p><span class="en-inline">View scheduled economic releases with currency filters, event times, actual figures, forecasts and previous readings in a dedicated panel.</span><span class="fa-inline">اخبار اقتصادی زمان‌بندی‌شده را با فیلتر ارزها، ساعت رویداد، مقادیر واقعی، پیش‌بینی و ارقام قبلی در یک پنل اختصاصی مشاهده کنید.</span></p>
-              <a class="shot-zoom shot-link" data-en-href="assets/PM9-ForexFactory-English.webp" data-fa-href="assets/PM9-ForexFactory-Persian.webp" href="assets/PM9-ForexFactory-English.webp" target="_blank" rel="noopener"><span class="en-inline">Open full-size screenshot</span><span class="fa-inline">مشاهده تصویر با اندازه کامل</span></a>
-            </figcaption>
-          </figure>
-        </div>
-        <div class="pm9-update-strip">
-          <div><span class="pm9-update-label"><span class="en-inline">ALSO IMPROVED</span><span class="fa-inline">بهبودهای دیگر</span></span>
-            <h3><span class="en-inline">A more refined trading workflow.</span><span class="fa-inline">جریان کاری روان‌تر و حرفه‌ای‌تر</span></h3>
-            <p><span class="en-inline">Previous trading days’ High/Low levels on the chart · quick Stop Loss and Take Profit adjustment with up/down arrows and pre-set pip steps · automatic SL/TP activation after a user-defined profit trigger in points · independent position management · multiple visual themes · live broker clock with seconds · performance improvements.</span><span class="fa-inline">نمایش سقف و کف روزهای معاملاتی گذشته روی چارت · تغییر سریع حد ضرر و حد سود با فلش‌های بالا و پایین و گام‌های پیپی از پیش تنظیم‌شده · فعال‌سازی خودکار استاپ و تی‌پی پس از رسیدن پوزیشن به میزان سودِ پوینتیِ تعیین‌شده توسط کاربر · مدیریت مستقل هر پوزیشن · تم‌های متنوع · ساعت زنده بروکر همراه با ثانیه · بهبود عملکرد.</span></p>
-          </div>
-          <div class="pm9-update-badge"><strong>14</strong><span><span class="en-inline">DAYS FREE</span><span class="fa-inline">روز تست رایگان</span></span></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="features">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">ONE PANEL · MANY WORKFLOWS</span><span class="fa-inline">یک پنل · ابزارهای متنوع</span></div>
-          <h2><span class="en-inline">Everything you need to manage a trade</span><span class="fa-inline">ابزارهای لازم برای مدیریت هر معامله</span></h2>
-          <p><span class="en-inline">Built around the practical actions traders repeat every session — from adjusting a position to reviewing the day.</span><span class="fa-inline">امکانات PM9 بر اساس کارهایی طراحی شده که معامله‌گر در طول هر سشن بارها انجام می‌دهد؛ از مدیریت یک پوزیشن تا بررسی عملکرد روز.</span></p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card"><div class="iconbox">◉</div><h3><span class="en-inline">Live position overview</span><span class="fa-inline">نمای زنده پوزیشن‌ها</span></h3><p><span class="en-inline">See symbol, Buy/Sell direction, lot size, floating profit or loss and a live holding timer for every managed position. Each row keeps the key actions beside the trade.</span><span class="fa-inline">برای هر پوزیشن تحت مدیریت، نماد، جهت خرید یا فروش، حجم، سود یا زیان شناور و زمان سپری‌شده را زنده ببینید. دکمه‌های اصلی مدیریت هم کنار همان ردیف قرار دارند.</span></p><span class="tag">LIVE POSITION CONTROL</span></article>
-          <article class="feature-card"><div class="iconbox">↗</div><h3><span class="en-inline">Fast market Buy / Sell</span><span class="fa-inline">ورود سریع با Market Buy / Sell</span></h3><p><span class="en-inline">Send Buy or Sell from the panel, see the current Bid/Ask price, adjust the lot size and configure a cooldown between entries. Useful for fast workflows, while the trader remains in control of each order.</span><span class="fa-inline">از پنل سفارش Buy یا Sell بفرستید، قیمت جاری Bid و Ask را ببینید، حجم را تنظیم کنید و بین ورودها فاصله زمانی بگذارید. اجرای سریع‌تر در اختیار شماست، اما تصمیم و کنترل هر سفارش همچنان با خودتان است.</span></p><span class="tag">FAST SCALP WORKFLOW</span></article>
-          <article class="feature-card"><div class="iconbox">⌖</div><h3><span class="en-inline">Visual pending-order builder</span><span class="fa-inline">سازنده بصری سفارش معلق</span></h3><p><span class="en-inline">Drag Entry, Stop Loss and Take Profit markers on the chart. Review estimated monetary loss, profit and R/R before placing Buy Limit, Buy Stop, Sell Limit or Sell Stop orders. Broker Stop/Freeze distance rules are checked before submission.</span><span class="fa-inline">نشانگرهای ورود، حد ضرر و حد سود را روی چارت جابه‌جا کنید. پیش از ثبت سفارش، برآورد مبلغ ضرر، سود و نسبت R/R را ببینید. ابزار بر اساس محل ورود، سفارش Buy Limit، Buy Stop، Sell Limit یا Sell Stop می‌سازد و محدودیت فاصله Stop/Freeze بروکر را بررسی می‌کند.</span></p><span class="tag">DRAG · REVIEW · PLACE</span></article>
-          <article class="feature-card"><div class="iconbox">½</div><h3><span class="en-inline">One-tap Half Close — with a loss confirmation</span><span class="fa-inline">بستن نصف حجم با تأیید هنگام ضرر</span></h3><p><span class="en-inline">When a position is profitable, one click closes approximately half its volume, adjusted to the broker's lot step and minimum. When it is losing, the first click asks for confirmation and a second click within three seconds executes the partial close.</span><span class="fa-inline">وقتی پوزیشن در سود است، با یک کلیک تقریباً نصف حجم آن بسته می‌شود؛ مقدار نهایی با گام و حداقل لات بروکر هماهنگ می‌شود. اگر پوزیشن در ضرر باشد، کلیک اول تأیید می‌خواهد و با کلیک دوم تا سه ثانیه بعد، بستن بخشی از حجم انجام می‌شود.</span></p><span class="tag">PROFIT: ONE CLICK · LOSS: CONFIRM</span></article>
-          <article class="feature-card"><div class="iconbox">⇧</div><h3><span class="en-inline">Break-even and Take Profit controls</span><span class="fa-inline">دکمه‌های فری و حد سود</span></h3><p><span class="en-inline">Set the BE offset, TP distance and trail step in the EA inputs. A click on BE moves SL to the configured offset from entry; a click on TP places the configured target. Further clicks advance the levels by the trail step. The action is manual: PM9 does not silently trail the position in the background.</span><span class="fa-inline">فاصله BE، فاصله TP و گام Trail را در ورودی‌های اکسپرت تنظیم کنید. با کلیک روی BE، حد ضرر به فاصله تعیین‌شده از نقطه ورود منتقل می‌شود و با کلیک روی TP حد سود در فاصله تنظیم‌شده قرار می‌گیرد. کلیک‌های بعدی سطح را با گام Trail جلو می‌برند؛ این فرآیند دستی است و تریلینگ خودکار در پس‌زمینه نیست.</span></p><span class="tag">CONFIGURED POINT OFFSETS</span></article>
-          <article class="feature-card"><div class="iconbox">⌃</div><h3><span class="en-inline">Previous Days’ High &amp; Low Levels</span><span class="fa-inline">نمایش سقف و کف روزهای قبل</span></h3><p><span class="en-inline">Display the High and Low levels of previous trading days directly on the chart. Use recent daily price extremes as a clear visual reference while reviewing the current market.</span><span class="fa-inline">سطوح سقف و کف روزهای معاملاتی گذشته را مستقیماً روی چارت نمایش دهید. هنگام بررسی بازار، از بیشترین و کمترین قیمت روزهای قبل به‌عنوان مرجع بصری برای مقایسه حرکت فعلی قیمت استفاده کنید.</span></p><span class="tag">PREVIOUS-DAY PRICE LEVELS</span></article>
-          <article class="feature-card"><div class="iconbox">↕</div><h3><span class="en-inline">Quick SL/TP Adjustment by Pip Steps</span><span class="fa-inline">تغییر سریع استاپ و تی‌پی با گام پیپی</span></h3><p><span class="en-inline">Set your preferred pip step in advance, then use the up and down arrow controls to move Stop Loss and Take Profit levels quickly in the configured increments.</span><span class="fa-inline">گام حرکتی موردنظر را بر اساس پیپ از قبل تنظیم کنید؛ سپس با فلش‌های بالا و پایین، سطوح حد ضرر و حد سود را سریع و دقیق، مطابق همان گام تغییر دهید.</span></p><span class="tag">PRE-SET PIP INCREMENTS</span></article>
-          <article class="feature-card"><div class="iconbox">⚡</div><h3><span class="en-inline">Profit-Triggered Automatic SL/TP</span><span class="fa-inline">استاپ و تی‌پی خودکار با شرط سود</span></h3><p><span class="en-inline">Choose the profit trigger in points and configure the Stop Loss and Take Profit distances. When a position reaches your specified profit threshold, PM9 automatically applies the configured SL and TP levels.</span><span class="fa-inline">مشخص کنید پوزیشن پس از رسیدن به چند پوینت سود، وارد مرحله اجرای تنظیمات شود و فاصله استاپ و تی‌پی را نیز از قبل تعیین کنید. با رسیدن پوزیشن به آستانه سود مشخص‌شده، PM9 سطوح حد ضرر و حد سود تنظیم‌شده را به‌صورت خودکار اعمال می‌کند.</span></p><span class="tag">USER-DEFINED PROFIT TRIGGER</span></article>
-          <article class="feature-card"><div class="iconbox">▥</div><h3><span class="en-inline">Daily and all-history statistics</span><span class="fa-inline">آمار روزانه و کل تاریخچه</span></h3><p><span class="en-inline">Review trade count, wins/losses, win rate, net result, best trade and worst trade for the selected day and the available account history.</span><span class="fa-inline">تعداد معاملات، برد و باخت، درصد برد، نتیجه خالص، بهترین و بدترین معامله را برای روز انتخاب‌شده و کل تاریخچه در دسترس حساب بررسی کنید.</span></p><span class="tag">PERFORMANCE REVIEW</span></article>
-          <article class="feature-card"><div class="iconbox">◷</div><h3><span class="en-inline">Position timer for short-hold rules</span><span class="fa-inline">تایمر مدت باز بودن پوزیشن</span></h3><p><span class="en-inline">For the first 60 seconds, the row shows a countdown; the final 10 seconds switch to a warning color. At 60 seconds the display turns green and continues as elapsed minutes and seconds. A visual reminder for traders monitoring minimum holding periods.</span><span class="fa-inline">در ۶۰ ثانیه اول، تایمر ردیف پوزیشن شمارش معکوس نشان می‌دهد؛ در ۱۰ ثانیه پایانی رنگ هشدار می‌گیرد. پس از رسیدن به یک دقیقه، تایمر سبز می‌شود و زمان سپری‌شده را به‌صورت دقیقه و ثانیه نمایش می‌دهد. یادآوری بصری برای معامله‌گرانی که محدودیت زمان نگهداری پوزیشن دارند.</span></p><span class="tag">60-SECOND VISUAL CUE</span></article>
-          <article class="feature-card"><div class="iconbox">◫</div><h3><span class="en-inline">Hourly chart markers</span><span class="fa-inline">خطوط عمودی ساعتی روی چارت</span></h3><p><span class="en-inline">Toggle vertical dashed lines at each broker-hour boundary. Use the visual time grid to observe price behaviour around session changes and recurring hourly windows — it is a reference, not a market prediction.</span><span class="fa-inline">خطوط عمودی نقطه‌چین در مرز هر ساعتِ زمان بروکر را روشن یا خاموش کنید. این تقسیم‌بندی کمک می‌کند رفتار قیمت را نزدیک تغییر سشن‌ها یا بازه‌های تکرارشونده بررسی کنید؛ ابزار پیش‌بینی بازار نیست.</span></p><span class="tag">HOURLY TIME CONTEXT</span></article>
-          <article class="feature-card"><div class="iconbox">⌁</div><h3><span class="en-inline">Hide and lock chart drawings</span><span class="fa-inline">مخفی‌کردن و قفل‌کردن ترسیمات چارت</span></h3><p><span class="en-inline">Hide supported user-drawn trend, trend-by-angle, horizontal, vertical and channel lines when the chart gets crowded, then show them again. Toggle drawing selectability to avoid accidentally selecting or moving objects while working.</span><span class="fa-inline">وقتی چارت شلوغ می‌شود، خطوط ترند، ترند زاویه‌ای، افقی، عمودی و کانال‌های ترسیمی پشتیبانی‌شده را موقتاً مخفی کنید و دوباره نمایش دهید. با غیرفعال‌کردن قابلیت انتخاب ترسیم‌ها، احتمال انتخاب یا جابه‌جایی تصادفی آن‌ها کمتر می‌شود.</span></p><span class="tag">CLEAN CHART · PROTECTED DRAWINGS</span></article>
-          <article class="feature-card"><div class="iconbox">◉</div><h3><span class="en-inline">Sounds and MT5 notifications</span><span class="fa-inline">صداهای رویداد و اعلان‌های MT5</span></h3><p><span class="en-inline">Choose separate sounds for opening and closing positions, TP, SL, pending activation and risk warnings. Optional Push and Email notifications use the notification settings configured in MetaTrader 5.</span><span class="fa-inline">برای باز و بسته‌شدن پوزیشن، برخورد به TP یا SL، فعال‌شدن سفارش معلق و هشدار ریسک صداهای جداگانه انتخاب کنید. اعلان‌های Push و Email نیز با تنظیمات خود متاتریدر ۵ کار می‌کنند.</span></p><span class="tag">SOUND · PUSH · EMAIL</span></article>
-          <article class="feature-card"><div class="iconbox">▤</div><h3><span class="en-inline">Detailed trade reports</span><span class="fa-inline">گزارش جزئی معاملات</span></h3><p><span class="en-inline">Review entry and exit time, prices, direction, volume, duration, net P/L and close reason. Manual exits are distinguished from Stop Loss and Take Profit. The HTML report opens in a browser and can be printed or saved as PDF.</span><span class="fa-inline">زمان ورود و خروج، قیمت‌ها، جهت، حجم، مدت معامله، سود و زیان خالص و دلیل بسته‌شدن را بررسی کنید. خروج دستی از خروج با Stop Loss و Take Profit تفکیک می‌شود. گزارش HTML در مرورگر باز می‌شود و قابلیت چاپ یا ذخیره به شکل PDF دارد.</span></p><span class="tag">HTML · PRINT / PDF</span></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="position-tools">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">MORE CONTROL WHEN THE MARKET MOVES FAST</span><span class="fa-inline">کنترل بیشتر وقتی بازار سریع حرکت می‌کند</span></div>
-          <h2><span class="en-inline">Set your boundaries before emotion takes over.</span><span class="fa-inline">قبل از اینکه هیجان بازار تصمیم بگیرد، حد و مرزهایتان را مشخص کنید.</span></h2>
-          <p><span class="en-inline">In volatile moments, repeated entries and oversized positions can happen quickly. PM9 lets you define limits in advance and checks new orders sent through its own panel against those limits.</span><span class="fa-inline">در لحظه‌های پرنوسان، ورودهای پشت‌سرهم و حجم‌های بزرگ ممکن است سریع اتفاق بیفتند. در PM9 می‌توانید محدودیت‌ها را از قبل تعیین کنید تا سفارش‌های جدیدی که از پنل خود اکسپرت می‌فرستید با آن سقف‌ها بررسی شوند.</span></p>
-        </div>
-        <div class="detail-grid">
-          <article class="detail-card"><div class="detail-kicker">01 · EXPOSURE LIMITS</div><h3><span class="en-inline">Three separate limits for position exposure</span><span class="fa-inline">سه محدودیت جداگانه برای کنترل حجم معاملات</span></h3><p><span class="en-inline">Set the maximum lot size for each new position, the maximum combined lots across managed positions and pending orders, and the maximum number of open positions. You can also cap the risk-percentage value entered in the panel. If a new order would exceed a configured limit, PM9 rejects the order submitted from the panel and shows an alert.</span><span class="fa-inline">حداکثر لات هر پوزیشن جدید، حداکثر مجموع لات پوزیشن‌ها و سفارش‌های معلق تحت مدیریت و حداکثر تعداد پوزیشن‌های باز را جداگانه تعیین کنید. همچنین می‌توانید برای درصد ریسک واردشده در پنل سقف بگذارید. اگر سفارش جدید از یکی از محدودیت‌ها عبور کند، PM9 سفارش ارسالی از پنل را رد می‌کند و هشدار می‌دهد.</span></p><div class="detail-note"><span class="en-inline"><strong>Why it matters:</strong> Pre-set limits can act as practical guardrails during high-volatility periods, when the urge to add another trade or increase size may be stronger. They do not eliminate emotional decisions or control orders placed outside PM9.</span><span class="fa-inline"><strong>کاربرد عملی:</strong> در زمان نوسان شدید، وقتی وسوسه ورود دوباره یا افزایش حجم بیشتر می‌شود، این سقف‌ها مثل حفاظ عملی عمل می‌کنند. البته احساسات را حذف نمی‌کنند و سفارش‌های خارج از PM9 را کنترل نمی‌کنند.</span></div></article>
-          <article class="detail-card"><div class="detail-kicker">02 · HOLDING-TIME AWARENESS</div><h3><span class="en-inline">A 60-second visual timer in every position row</span><span class="fa-inline">تایمر ۶۰ ثانیه‌ای کنار هر پوزیشن</span></h3><p><span class="en-inline">The timer counts down during the first minute. Its color becomes more urgent in the final 10 seconds, then turns green at 60 seconds and switches to elapsed time. Useful for traders monitoring minimum holding periods set by some brokers or prop firms.</span><span class="fa-inline">تایمر در دقیقه اول شمارش معکوس دارد. در ۱۰ ثانیه پایانی رنگ هشدار می‌گیرد و با رسیدن به ۶۰ ثانیه سبز می‌شود و زمان سپری‌شده را نشان می‌دهد. برای معامله‌گرانی مفید است که حداقل زمان نگهداری پوزیشن در برخی بروکرها یا پراپ‌ها را کنترل می‌کنند.</span></p><div class="timer-demo"><span class="timer-pill">00:25</span><span class="timer-pill warn">00:08</span><span class="timer-pill ready">1:00+</span></div></article>
-          <article class="detail-card"><div class="detail-kicker">03 · PARTIAL CLOSE</div><h3><span class="en-inline">Take partial profit, with an extra check when in loss</span><span class="fa-inline">خروج بخشی از پوزیشن؛ با تأیید اضافه هنگام ضرر</span></h3><p><span class="en-inline">A profitable position can be half-closed with one click. If the position is negative, PM9 changes the button to a confirmation state; click again within three seconds to confirm. The partial volume is adjusted to the symbol's minimum lot and volume step.</span><span class="fa-inline">اگر پوزیشن در سود باشد، با یک کلیک نصف حجم آن بسته می‌شود. اگر پوزیشن منفی باشد، دکمه به حالت تأیید تغییر می‌کند و باید تا سه ثانیه بعد دوباره کلیک کنید. حجم خروجی نیز با حداقل لات و گام حجمی نماد هماهنگ می‌شود.</span></p></article>
-          <article class="detail-card"><div class="detail-kicker">04 · MANUAL BE / TP</div><h3><span class="en-inline">Quick BE and TP actions for active scalping</span><span class="fa-inline">دسترسی سریع به فری و تی‌پی برای اسکالپ فعال</span></h3><p><span class="en-inline">Set the BE offset (positive or negative points), TP distance and trail step in the EA inputs. A click on BE moves SL to the configured offset from entry; a click on TP places the configured target. Further clicks advance the level by the trail step. The action is manual, not automatic background trailing.</span><span class="fa-inline">فاصله BE را با مقدار مثبت یا منفی بر حسب پوینت، فاصله TP و گام Trail را در ورودی‌های اکسپرت تنظیم کنید. با کلیک روی BE، حد ضرر به فاصله تعیین‌شده از نقطه ورود منتقل می‌شود و با کلیک روی TP حد سود در فاصله تنظیم‌شده قرار می‌گیرد. کلیک‌های بعدی سطح را با گام Trail جلو می‌برند. این عمل دستی است، نه تریلینگ خودکار.</span></p><div class="detail-note"><span class="en-inline">Market Buy/Sell orders from PM9 are sent without an initial SL/TP. Set your protection after entry using the row controls or MT5.</span><span class="fa-inline">سفارش‌های Market Buy/Sell در نسخه فعلی با SL/TP اولیه ارسال نمی‌شوند. پس از ورود، از دکمه‌های ردیف پوزیشن یا ابزارهای MT5 برای تعیین حدها استفاده کنید.</span></div></article>
-          <article class="detail-card"><div class="detail-kicker">05 · HOURLY CONTEXT</div><h3><span class="en-inline">See the chart divided into broker-hour intervals</span><span class="fa-inline">چارت را بر اساس ساعت بروکر بخش‌بندی کنید</span></h3><p><span class="en-inline">Hourly Lines draws a vertical dashed marker at each broker-hour boundary. This makes it easier to review what happened around session transitions and recurring hourly windows in your own chart history. It provides context only and does not forecast news or price volatility.</span><span class="fa-inline">Hourly Lines در مرز هر ساعت بروکر یک خط عمودی نقطه‌چین رسم می‌کند. با این تقسیم‌بندی می‌توانید اتفاقات نزدیک تغییر سشن‌ها یا ساعت‌های پرتکرار را در تاریخچه چارت راحت‌تر بررسی کنید. این ابزار فقط زمینه زمانی می‌دهد و خبر یا نوسان قیمت را پیش‌بینی نمی‌کند.</span></p><div class="hourly-visual" aria-hidden="true"><span>08:00</span><i></i><span>09:00</span><i></i><span>10:00</span><i></i><span>11:00</span><i></i><span>12:00</span></div></article>
-          <article class="detail-card"><div class="detail-kicker">06 · CHART CLEANUP</div><h3><span class="en-inline">Hide the noise. Lock the drawings.</span><span class="fa-inline">خطوط اضافی را مخفی کنید؛ ترسیمات را قفل کنید.</span></h3><p><span class="en-inline">Hide Lines temporarily hides supported user-drawn trend, trend-by-angle, horizontal, vertical and channel objects while leaving PM9's hourly and pending-order lines visible. Drawing Selectability lets you disable object selection to reduce accidental clicks, moves or deletions.</span><span class="fa-inline">دکمه Hide Lines خطوط ترند، ترند زاویه‌ای، افقی، عمودی و کانال ترسیمی کاربر را موقتاً مخفی می‌کند؛ خطوط ساعتی و سفارش معلق PM9 باقی می‌مانند. گزینه انتخاب‌پذیری ترسیم‌ها را غیرفعال می‌کند تا احتمال کلیک، جابه‌جایی یا حذف تصادفی کمتر شود.</span></p></article>
-        </div>
-        <div class="warning-note" style="max-width:900px;margin:20px auto 0"><span class="en-inline"><strong>Timing note:</strong> In v<span data-site-version>19.41</span>, reports highlight closed trades shorter than 60 seconds and distinguish manual exits from TP/SL exits. There is no separate 30-second report category in this build.</span><span class="fa-inline"><strong>نکته زمان:</strong> در نسخه <span data-site-version>19.41</span>، گزارش معاملات بسته‌شده زیر ۶۰ ثانیه را هایلایت می‌کند و خروج دستی را از TP/SL جدا نشان می‌دهد. در این نسخه دسته‌بندی جداگانه‌ای برای زیر ۳۰ ثانیه وجود ندارد.</span></div>
-      </div>
-    </section>
-
-    <section id="risk">
-      <div class="wrap">
-        <div class="dd-panel">
-          <div>
-            <div class="kicker"><span class="en-inline">PROP-STYLE DAILY DRAWDOWN GUARD</span><span class="fa-inline">محافظ دراودان روزانه با منطق پراپ</span></div>
-            <h2><span class="en-inline">Know your daily limit.<br>Keep it in view.</span><span class="fa-inline">سقف ضرر روزانه را بدانید؛<br>همیشه جلوی چشم‌تان باشد.</span></h2>
-            <p><span class="en-inline">Set a daily drawdown percentage. PM9 calculates the corresponding money limit from the balance at the broker's day start and keeps that baseline fixed for the 24-hour trading day. The panel displays the daily net result and changes its visual warning state as the limit is approached or reached.</span><span class="fa-inline">درصد دراودان روزانه را تعیین کنید. PM9 معادل دلاری آن را بر اساس بالانس ابتدای روز بروکر محاسبه می‌کند و این مبنا را برای همان بازهٔ ۲۴ ساعته ثابت نگه می‌دارد. نتیجهٔ خالص روز در پنل نمایش داده می‌شود و با نزدیک شدن به سقف یا عبور از آن، وضعیت هشدار بصری تغییر می‌کند.</span></p>
-            <ul class="bullet-list">
-              <li><span class="tick">✓</span><span class="en-inline">Uses realized results and current floating P/L in its daily net calculation.</span><span class="fa-inline">در محاسبهٔ نتیجهٔ خالص روز، سود و زیان تحقق‌یافته و شناور را لحاظ می‌کند.</span></li>
-              <li><span class="tick">✓</span><span class="en-inline">The baseline resets at broker midnight and remains fixed for the day.</span><span class="fa-inline">مبنای محاسبه در نیمه‌شب بروکر بازنشانی و تا پایان روز ثابت می‌ماند.</span></li>
-              <li><span class="tick">✓</span><span class="en-inline">Blocks new market and pending orders submitted through PM9 after the configured limit is breached.</span><span class="fa-inline">پس از عبور از حد تعیین‌شده، ثبت سفارش Market و Pending جدید از طریق PM9 را متوقف می‌کند.</span></li>
-            </ul>
-            <div class="warning-note"><span class="en-inline"><strong>Important:</strong> The guard is a monitor and order-entry gate. It does not automatically close existing positions or remove orders placed outside PM9.</span><span class="fa-inline"><strong>نکتهٔ مهم:</strong> این قابلیت ابزار پایش و محدودسازی ورود سفارش جدید است؛ پوزیشن‌های باز را خودکار نمی‌بندد و سفارش‌هایی را که خارج از PM9 ثبت شده‌اند به‌صورت خودکار حذف نمی‌کند.</span></div>
-          </div>
-          <div class="dd-process">
-            <div class="dd-process-title"><span class="en-inline">How the daily guard works</span><span class="fa-inline">عملکرد محافظ دراودان روزانه</span></div>
-            <div class="dd-stage"><div class="dd-stage-num">01</div><div><b><span class="en-inline">Broker-day baseline</span><span class="fa-inline">مبنای ابتدای روز بروکر</span></b><span><span class="en-inline">The starting balance is captured at the broker's day start and held for that 24-hour period.</span><span class="fa-inline">بالانس شروع روز بروکر ثبت می‌شود و برای همان بازه ۲۴ ساعته ثابت می‌ماند.</span></span></div></div>
-            <div class="dd-stage"><div class="dd-stage-num">02</div><div><b><span class="en-inline">Daily net result</span><span class="fa-inline">نتیجه خالص روز</span></b><span><span class="en-inline">Realized results and the floating P/L of open positions are included in the calculation.</span><span class="fa-inline">نتایج تحقق‌یافته و سود و زیان شناور پوزیشن‌های باز در محاسبه لحاظ می‌شوند.</span></span></div></div>
-            <div class="dd-stage"><div class="dd-stage-num">03</div><div><b><span class="en-inline">Warning and entry restriction</span><span class="fa-inline">هشدار و محدودیت ورود</span></b><span><span class="en-inline">At the configured limit, PM9 warns and rejects new Market and Pending orders submitted through PM9.</span><span class="fa-inline">هنگام رسیدن به حد تعیین‌شده، PM9 هشدار می‌دهد و سفارش‌های جدید Market و Pending ارسالی از داخل PM9 را رد می‌کند.</span></span></div></div>
-          </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="workspace">
-      <div class="wrap">
-        <div class="split">
-          <div class="split-copy">
-            <div class="kicker"><span class="en-inline">PERSONALIZE YOUR WORKSPACE</span><span class="fa-inline">فضای کار مطابق سلیقه شما</span></div>
-            <h2><span class="en-inline">A panel that adapts to your workflow.</span><span class="fa-inline">پنلی هماهنگ با شیوه کار شما.</span></h2>
-            <p><span class="en-inline">Move the panel anywhere on the chart, resize it, collapse it to a compact header, and keep your preferred layout between sessions. Switch language and theme directly from the panel.</span><span class="fa-inline">پنل را روی هر قسمت چارت جابه‌جا کنید، اندازه‌اش را تغییر دهید، آن را به یک هدر جمع‌وجور تبدیل کنید و چیدمان دلخواهتان را برای دفعات بعد نگه دارید. زبان و تم را نیز مستقیماً از خود پنل تغییر دهید.</span></p>
-            <div class="theme-row">
-              <span class="theme-pill">Dark Pro</span><span class="theme-pill">Midnight Blue</span><span class="theme-pill">Trading Classic</span><span class="theme-pill">Minimal Light</span><span class="theme-pill">Frosted Glass</span>
-            </div>
-          </div>
-          <div class="workspace-tiles">
-            <div class="workspace-tile"><b><span class="en-inline">Flexible layout</span><span class="fa-inline">چیدمان منعطف</span></b><span><span class="en-inline">Drag, resize, collapse and reopen the floating panel.</span><span class="fa-inline">پنل شناور را جابه‌جا، کوچک و بزرگ یا جمع و باز کنید.</span></span></div>
-            <div class="workspace-tile"><b><span class="en-inline">Language & typography</span><span class="fa-inline">زبان و تایپوگرافی</span></b><span><span class="en-inline">Switch between Persian and English and adjust font preferences.</span><span class="fa-inline">بین فارسی و انگلیسی جابه‌جا شوید و تنظیمات فونت را تغییر دهید.</span></span></div>
-            <div class="workspace-tile"><b><span class="en-inline">Trade scope</span><span class="fa-inline">محدوده مدیریت</span></b><span><span class="en-inline">Manage all symbols or the current chart symbol, with an optional Magic Number filter.</span><span class="fa-inline">همه نمادها یا نماد چارت را مدیریت کنید و در صورت نیاز فیلتر مجیک نامبر داشته باشید.</span></span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="reports" class="report-section">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">SEE THE DETAIL</span><span class="fa-inline">جزئیات عملکرد را ببینید</span></div>
-          <h2><span class="en-inline">A clearer picture of your trading day</span><span class="fa-inline">تصویری دقیق‌تر از عملکرد معاملاتی شما</span></h2>
-          <p><span class="en-inline">PM9 turns the account's available trade history into a structured review — not just a profit number.</span><span class="fa-inline">PM9 تاریخچهٔ معاملات در دسترس حساب را به گزارشی قابل بررسی تبدیل می‌کند؛ فراتر از یک عدد سود و زیان.</span></p>
-        </div>
-        <div class="report-grid">
-          <article class="report-card"><div class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"/></svg></div><h3><span class="en-inline">Metrics at a glance</span><span class="fa-inline">شاخص‌های کلیدی در یک نگاه</span></h3><p><span class="en-inline">Today and all-time summaries include:</span><span class="fa-inline">خلاصهٔ عملکرد امروز و کل تاریخچه شامل این موارد است:</span></p><ul><li><span class="en-inline">Total closed trades, wins and losses</span><span class="fa-inline">تعداد معاملات بسته‌شده، برد و باخت</span></li><li><span class="en-inline">Win rate and net P/L</span><span class="fa-inline">درصد برد و سود و زیان خالص</span></li><li><span class="en-inline">Best and worst trade</span><span class="fa-inline">بهترین و بدترین معامله</span></li></ul></article>
-          <article class="report-card"><div class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18H5zM8 7h8M8 11h8M8 15h4"/><path d="M15 18h2"/></svg></div><h3><span class="en-inline">Trade-by-trade review</span><span class="fa-inline">بررسی تک‌تک معاملات</span></h3><p><span class="en-inline">Each position is consolidated into one detailed row with:</span><span class="fa-inline">اطلاعات هر پوزیشن در یک ردیف یکپارچه نمایش داده می‌شود:</span></p><ul><li><span class="en-inline">Entry/exit times and prices</span><span class="fa-inline">زمان و قیمت ورود و خروج</span></li><li><span class="en-inline">Symbol, direction, volume and net result</span><span class="fa-inline">نماد، جهت، حجم و نتیجهٔ خالص</span></li><li><span class="en-inline">Holding duration and exit reason</span><span class="fa-inline">مدت نگهداری و دلیل بسته‌شدن</span></li></ul></article>
-          <article class="report-card"><div class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h12v18H6zM9 7h6M9 11h6M9 15h4"/><path d="M3 7v14h12"/></svg></div><h3><span class="en-inline">Flexible date & sorting</span><span class="fa-inline">انتخاب تاریخ و مرتب‌سازی</span></h3><p><span class="en-inline">Choose a date in the Jalali or Gregorian calendar, then sort the exported list by time, profit, loss, open positions or wins/losses.</span><span class="fa-inline">تاریخ را با تقویم شمسی یا میلادی انتخاب کنید و فهرست خروجی را بر اساس زمان، سود، ضرر، پوزیشن‌های باز یا برد و باخت مرتب کنید.</span></p></article>
-          <article class="report-card"><div class="iconbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 3h9l4 4v14H6zM15 3v5h5M9 13h7M9 17h7"/><path d="M3 7v14h12"/></svg></div><h3><span class="en-inline">Web page & PDF-ready output</span><span class="fa-inline">صفحه وب و خروجی آمادهٔ PDF</span></h3><p><span class="en-inline">Generate a detailed HTML report and open it in the default browser. The print layout is designed for saving or printing as PDF.</span><span class="fa-inline">گزارش HTML کامل ایجاد و در مرورگر پیش‌فرض باز می‌شود. قالب چاپ گزارش برای ذخیره یا چاپ به‌صورت PDF آماده شده است.</span></p></article>
-        </div>
-        <div class="warning-note" style="max-width:860px;margin:18px auto 0"><span class="en-inline"><strong>Sub-minute visibility:</strong> Closed trades under 60 seconds are visually flagged in reports — manual exits are distinguished from TP/SL exits. This is a reporting aid, not an automatic broker-rule enforcement feature.</span><span class="fa-inline"><strong>نمایش معاملات زیر یک دقیقه:</strong> معاملات بسته‌شده با مدت کمتر از ۶۰ ثانیه در گزارش مشخص می‌شوند و خروج دستی از خروج TP/SL تفکیک می‌شود. این قابلیت برای بررسی گزارش است و به‌معنای اعمال خودکار قوانین بروکر نیست.</span></div>
-      </div>
-    </section>
-
-    <section id="trial">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">GET STARTED</span><span class="fa-inline">شروع کار با PM9</span></div>
-          <h2><span class="en-inline">Try the full workflow on a demo account</span><span class="fa-inline">ابتدا امکانات را روی حساب دمو امتحان کنید</span></h2>
-          <p><span class="en-inline">The source version includes a self-starting 14-day trial for demo accounts. No trial license file is needed to begin the demo trial.</span><span class="fa-inline">در این نسخه، تست رایگان دوهفته‌ای روی حساب دمو به‌صورت خودکار شروع می‌شود و برای آغاز دورهٔ تست، فایل لایسنس آزمایشی لازم نیست.</span></p>
-        </div>
-        <div class="steps">
-          <article class="step"><h3><span class="en-inline">Install PM9 in MT5 Desktop</span><span class="fa-inline">نصب در نسخه دسکتاپ MT5</span></h3><p><span class="en-inline">Download the PM9 Expert Advisor from the official PM9 Telegram channel, then add it to MetaTrader 5 and attach it to your chart.</span><span class="fa-inline">فایل اکسپرت PM9 را از کانال رسمی تلگرام دریافت کنید، سپس آن را به متاتریدر ۵ اضافه کرده و روی چارت مورد نظر اجرا کنید.</span></p></article>
-          <article class="step"><h3><span class="en-inline">Run it on a demo account</span><span class="fa-inline">اجرا روی حساب دمو</span></h3><p><span class="en-inline">The 14-day trial starts automatically on its first run on a demo account. Explore the panel and its tools in a simulated environment.</span><span class="fa-inline">با اولین اجرا روی حساب دمو، دورهٔ تست دوهفته‌ای آغاز می‌شود. پنل و ابزارهای آن را در محیط آزمایشی بررسی کنید.</span></p></article>
-          <article class="step"><h3><span class="en-inline">Request your license</span><span class="fa-inline">درخواست لایسنس</span></h3><p><span class="en-inline">For a paid license, contact PM9 support. Activation is linked to the device code, authorized account number(s) and broker server name(s).</span><span class="fa-inline">برای دریافت لایسنس با پشتیبانی PM9 تماس بگیرید. فعال‌سازی به کد دستگاه، شماره حساب‌های مجاز و نام سرور بروکر متصل می‌شود.</span></p></article>
-        </div>
-        <div class="trial-box">
-          <div><h3><span class="en-inline">Your 14-day trial starts on demo — not on a real account.</span><span class="fa-inline">تست دوهفته‌ای روی دمو شروع می‌شود، نه روی حساب واقعی.</span></h3><p><span class="en-inline">A real account without a valid paid license remains locked. The free trial is intended for demo testing only.</span><span class="fa-inline">حساب واقعی بدون لایسنس معتبر در حالت قفل می‌ماند. نسخهٔ آزمایشی رایگان صرفاً برای تست روی حساب دمو است.</span></p></div>
-          <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Go to download & support</span><span class="fa-inline">رفتن به دانلود و پشتیبانی</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">DOWNLOAD · UPDATES · SUPPORT</span><span class="fa-inline">دانلود · اطلاع از به‌روزرسانی‌ها · پشتیبانی</span></div>
-          <h2><span class="en-inline">Get the trial and stay in touch with PM9.</span><span class="fa-inline">نسخه آزمایشی را دریافت کنید و با PM9 در ارتباط بمانید.</span></h2>
-          <p><span class="en-inline">The 14-day trial starts automatically on a demo account. Use the Telegram channel for the EA download and release updates; contact support for purchase and license questions.</span><span class="fa-inline">تست دوهفته‌ای با اجرای اکسپرت روی حساب دمو به‌صورت خودکار شروع می‌شود. برای دانلود اکسپرت و اطلاع از نسخه‌های جدید به کانال تلگرام مراجعه کنید و برای خرید و لایسنس با پشتیبانی در ارتباط باشید.</span></p>
-        </div>
-        <div class="contact-grid">
-          <article class="contact-card" id="contact-support"><div class="iconbox">✉</div><h3><span class="en-inline">Contact support</span><span class="fa-inline">تماس با پشتیبانی</span></h3><p><span class="en-inline">For license enquiries, pricing, activation and technical support.</span><span class="fa-inline">برای پرسش درباره لایسنس، قیمت، فعال‌سازی و پشتیبانی فنی.</span></p><span class="contact-address" data-contact-email>pm9support@gmail.com</span><a class="btn btn-ghost" data-email-link href="mailto:pm9support@gmail.com"><span class="en-inline">Email PM9 support</span><span class="fa-inline">ارسال ایمیل به پشتیبانی</span></a></article>
-          <article class="contact-card"><div class="iconbox">➤</div><h3><span class="en-inline">Download & release updates</span><span class="fa-inline">دانلود و اطلاع از نسخه‌های جدید</span></h3><p><span class="en-inline">Download PM9 and follow release announcements from the official Telegram channel.</span><span class="fa-inline">برای دریافت فایل اکسپرت و دنبال‌کردن اطلاعیه‌های انتشار نسخه‌های جدید، از کانال رسمی تلگرام استفاده کنید.</span></p><a class="btn btn-primary is-disabled" data-telegram-link href="#contact" target="_blank" rel="noopener"><span class="en-inline">Open PM9 Telegram channel</span><span class="fa-inline">ورود به کانال تلگرام PM9</span></a><div class="pricing-contact-note" data-telegram-pending><span class="en-inline">Telegram link will be added in the Admin panel.</span><span class="fa-inline">لینک تلگرام را در پنل مدیریت وارد کنید.</span></div></article>
-        </div>
-        <div class="trial-box"><div><h3><span class="en-inline">Remember: the free 14-day trial is for demo accounts.</span><span class="fa-inline">یادتان باشد: تست رایگان دوهفته‌ای مخصوص حساب دمو است.</span></h3><p><span class="en-inline">A real account requires a valid paid license. PM9 is a management tool, not a strategy or profit guarantee.</span><span class="fa-inline">حساب واقعی به لایسنس معتبر نیاز دارد. PM9 ابزار مدیریت معاملات است، نه استراتژی معاملاتی یا تضمین سود.</span></p></div><a class="btn btn-ghost" href="#pricing"><span class="en-inline">View license options</span><span class="fa-inline">مشاهده پلن‌های لایسنس</span></a></div>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">CLEAR & TRANSPARENT</span><span class="fa-inline">شفاف و روشن</span></div>
-          <h2><span class="en-inline">Frequently asked questions</span><span class="fa-inline">سؤالات پرتکرار</span></h2>
-        </div>
-        <div class="faq">
-          <details><summary><span class="en-inline">Does PM9 automatically close my positions when daily drawdown is reached?</span><span class="fa-inline">آیا PM9 هنگام رسیدن به سقف دراودان، پوزیشن‌ها را خودکار می‌بندد؟</span></summary><p><span class="en-inline">No. The daily guard monitors net daily results, warns when the configured limit is touched and blocks new market or pending orders submitted through PM9. It does not automatically close existing positions or cancel orders placed outside PM9.</span><span class="fa-inline">خیر. گارد روزانه نتیجهٔ خالص روز را پایش می‌کند، هنگام رسیدن به سقف هشدار می‌دهد و ثبت سفارش Market یا Pending جدید از داخل PM9 را متوقف می‌کند. پوزیشن‌های باز را خودکار نمی‌بندد و سفارش‌های ثبت‌شده از بیرون PM9 را لغو نمی‌کند.</span></p></details>
-          <details><summary><span class="en-inline">Are Stop Loss and Take Profit automatically attached to one-click market orders?</span><span class="fa-inline">آیا سفارش Market با حد ضرر و حد سود خودکار باز می‌شود؟</span></summary><p><span class="en-inline">No. The current source sends PM9 one-click market orders with no initial SL or TP. You can use the position-row BE and TP controls to set or adjust those levels afterwards, or manage them directly through MT5.</span><span class="fa-inline">خیر. در سورس فعلی، سفارش‌های Market با SL و TP اولیهٔ صفر ارسال می‌شوند. پس از ورود می‌توانید از دکمه‌های BE و TP در ردیف پوزیشن برای تعیین یا تغییر این سطوح استفاده کنید یا آن‌ها را مستقیماً در MT5 مدیریت کنید.</span></p></details>
-          <details><summary><span class="en-inline">Does percentage-based risk sizing guarantee my maximum loss?</span><span class="fa-inline">آیا محاسبه حجم بر اساس درصد ریسک، حداکثر ضرر را تضمین می‌کند؟</span></summary><p><span class="en-inline">No. The risk input is used to estimate a position size using PM9's internal reference-price-move model. It is not a guarantee of the final loss. Actual risk depends on your Stop Loss, symbol specifications, spread, slippage, execution and broker conditions.</span><span class="fa-inline">خیر. ورودی درصد ریسک برای برآورد حجم معامله با مدل حرکت مرجع قیمت در PM9 استفاده می‌شود و تضمین‌کنندهٔ ضرر نهایی نیست. ریسک واقعی به حد ضرر، مشخصات نماد، اسپرد، لغزش قیمت، نحوهٔ اجرا و شرایط بروکر بستگی دارد.</span></p></details>
-          <details><summary><span class="en-inline">Which pending order types can I create with the visual builder?</span><span class="fa-inline">با ابزار بصری چه نوع سفارش معلقی می‌توان ثبت کرد؟</span></summary><p><span class="en-inline">The builder places Buy Limit, Buy Stop, Sell Limit and Sell Stop orders. It validates entry, SL and TP distances against the broker's minimum stop/freeze levels before sending the order.</span><span class="fa-inline">این ابزار سفارش‌های Buy Limit، Buy Stop، Sell Limit و Sell Stop ثبت می‌کند. پیش از ارسال سفارش، فاصلهٔ قیمت ورود، حد ضرر و حد سود را با حداقل فاصله‌های Stop و Freeze بروکر بررسی می‌کند.</span></p></details>
-          <details><summary><span class="en-inline">Can PM9 manage positions on multiple symbols?</span><span class="fa-inline">آیا PM9 پوزیشن‌های چند نماد را مدیریت می‌کند؟</span></summary><p><span class="en-inline">Yes. The “Manage all symbols” setting can include positions across symbols, or you can restrict PM9 to the current chart symbol. A Magic Number filter is also available.</span><span class="fa-inline">بله. با گزینهٔ «مدیریت همه نمادها» می‌توانید پوزیشن‌های نمادهای مختلف را مدیریت کنید یا مدیریت را به نماد چارت فعلی محدود کنید. فیلتر Magic Number نیز در دسترس است.</span></p></details>
-          <details><summary><span class="en-inline">How do reports become PDF files?</span><span class="fa-inline">گزارش‌ها چگونه به PDF تبدیل می‌شوند؟</span></summary><p><span class="en-inline">PM9 generates a detailed HTML report and opens it in the default browser. Use the browser's Print command and choose “Save as PDF” to create a PDF copy.</span><span class="fa-inline">PM9 گزارش کامل HTML را ایجاد و در مرورگر پیش‌فرض باز می‌کند. از گزینهٔ Print مرورگر استفاده کنید و برای ساخت PDF، گزینهٔ «Save as PDF» را انتخاب کنید.</span></p></details>
-          <details><summary><span class="en-inline">What platform is required?</span><span class="fa-inline">برای اجرای اکسپرت به چه پلتفرمی نیاز است؟</span></summary><p><span class="en-inline">PM9 is an Expert Advisor for MetaTrader 5 Desktop. This build uses Windows system APIs for certain integrations such as hardware identification, clipboard operations and opening report pages, so a Windows desktop environment is the intended platform.</span><span class="fa-inline">PM9 یک اکسپرت برای نسخهٔ دسکتاپ MetaTrader 5 است. این نسخه برای برخی امکانات مانند شناسایی سخت‌افزار، کار با کلیپ‌بورد و بازکردن گزارش‌ها از APIهای ویندوز استفاده می‌کند؛ بنابراین محیط دسکتاپ ویندوز بستر مورد نظر برای اجرای آن است.</span></p></details>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="pricing-section">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker"><span class="en-inline">SIMPLE LICENSE OPTIONS</span><span class="fa-inline">پلن‌های شفاف لایسنس</span></div>
-          <h2><span class="en-inline">Choose the PM9 license that fits your workflow.</span><span class="fa-inline">پلن لایسنسی را انتخاب کنید که با شیوه کارتان هماهنگ است.</span></h2>
-          <p><span class="en-inline">Three license durations. Contact support to arrange purchase and activation.</span><span class="fa-inline">سه بازه اعتبار لایسنس. برای خرید و فعال‌سازی با پشتیبانی تماس بگیرید.</span></p>
-        </div>
-        <div class="pricing-grid">
-          <article class="price-card featured lifetime-card"><div class="price-icon" aria-hidden="true">∞</div><div class="price-label"><span class="en-inline">LIFETIME</span><span class="fa-inline">لایف‌تایم</span></div><h3><span class="en-inline">Lifetime License</span><span class="fa-inline">لایسنس مادام‌العمر</span></h3><div class="price-sub"><span class="en-inline">One-time payment</span><span class="fa-inline">پرداخت یک‌باره</span></div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="lifetime" hidden></del><strong data-price-value="lifetime">$349</strong></div><small data-price-unit>USD</small></div><div class="price-note"><span class="en-inline">No annual renewal.</span><span class="fa-inline">بدون نیاز به تمدید سالانه.</span></div><ul><li><span class="en-inline">Permanent license validity</span><span class="fa-inline">اعتبار نامحدود لایسنس</span></li><li><span class="en-inline">PM9 trade-management tools</span><span class="fa-inline">دسترسی به ابزارهای مدیریت PM9</span></li><li><span class="en-inline">Use up to 5 MT5 trading accounts (demo and/or real) on one licensed computer. The license stays bound to that system — for example, 2 demo + 3 real accounts.</span><span class="fa-inline">امکان استفاده از حداکثر ۵ حساب معاملاتی MT5 (دمو و/یا ریل) روی یک سیستم دارای لایسنس؛ مثلاً ۲ حساب دمو و ۳ حساب ریل. لایسنس فقط روی همان سیستم معتبر است.</span></li></ul><a class="btn btn-primary" data-purchase-link data-umami-event="license_request" data-umami-event-plan="lifetime" href="mailto:pm9support@gmail.com?subject=PM9%20Lifetime%20License"><span class="en-inline">Request a License</span><span class="fa-inline">درخواست خرید لایسنس</span></a></article>
-          <article class="price-card annual-card"><div class="price-icon" aria-hidden="true">◆</div><div class="price-label"><span class="en-inline">ANNUAL LICENSE</span><span class="fa-inline">لایسنس سالانه</span></div><h3><span class="en-inline">Annual License</span><span class="fa-inline">لایسنس سالانه</span></h3><div class="price-sub"><span class="en-inline">12 months of access</span><span class="fa-inline">۱۲ ماه اعتبار</span></div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="annual" hidden></del><strong data-price-value="annual">$149</strong></div><small data-price-unit>USD</small></div><div class="price-note"><span class="en-inline">Billed once for 12 months of access.</span><span class="fa-inline">پرداخت یک‌باره برای ۱۲ ماه دسترسی.</span></div><ul><li><span class="en-inline">12-month license validity</span><span class="fa-inline">اعتبار ۱۲ ماهه لایسنس</span></li><li><span class="en-inline">Full PM9 feature access</span><span class="fa-inline">دسترسی کامل به امکانات PM9</span></li><li><span class="en-inline">Renew when the term ends</span><span class="fa-inline">امکان تمدید پس از پایان اعتبار</span></li><li><span class="en-inline">Use up to 5 MT5 trading accounts (demo and/or real) on one licensed computer. The license stays bound to that system — for example, 2 demo + 3 real accounts.</span><span class="fa-inline">امکان استفاده از حداکثر ۵ حساب معاملاتی MT5 (دمو و/یا ریل) روی یک سیستم دارای لایسنس؛ مثلاً ۲ حساب دمو و ۳ حساب ریل. لایسنس فقط روی همان سیستم معتبر است.</span></li></ul><a class="btn btn-ghost" data-purchase-link data-umami-event="license_request" data-umami-event-plan="annual" href="mailto:pm9support@gmail.com?subject=PM9%20Annual%20License"><span class="en-inline">Request a License</span><span class="fa-inline">درخواست خرید لایسنس</span></a></article>
-          <article class="price-card monthly-card"><div class="price-icon" aria-hidden="true">◷</div><div class="price-label"><span class="en-inline">MONTHLY</span><span class="fa-inline">ماهانه</span></div><h3><span class="en-inline">1-month license</span><span class="fa-inline">لایسنس یک‌ماهه</span></h3><div class="price-sub"><span class="en-inline">A shorter commitment</span><span class="fa-inline">تعهد کوتاه‌مدت‌تر</span></div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="monthly" hidden></del><strong data-price-value="monthly">$19</strong></div><small data-price-unit>USD</small></div><div class="price-note"><span class="en-inline">Valid for one month.</span><span class="fa-inline">دارای اعتبار یک ماهه.</span></div><ul><li><span class="en-inline">1-month license validity</span><span class="fa-inline">اعتبار یک‌ماهه لایسنس</span></li><li><span class="en-inline">Full PM9 feature access</span><span class="fa-inline">دسترسی کامل به امکانات PM9</span></li><li><span class="en-inline">Renew monthly as needed</span><span class="fa-inline">تمدید ماهانه در صورت نیاز</span></li><li><span class="en-inline">Use up to 5 MT5 trading accounts (demo and/or real) on one licensed computer. The license stays bound to that system — for example, 2 demo + 3 real accounts.</span><span class="fa-inline">امکان استفاده از حداکثر ۵ حساب معاملاتی MT5 (دمو و/یا ریل) روی یک سیستم دارای لایسنس؛ مثلاً ۲ حساب دمو و ۳ حساب ریل. لایسنس فقط روی همان سیستم معتبر است.</span></li></ul><a class="btn btn-ghost" data-purchase-link data-umami-event="license_request" data-umami-event-plan="monthly" href="mailto:pm9support@gmail.com?subject=PM9%20Monthly%20License"><span class="en-inline">Request a License</span><span class="fa-inline">درخواست خرید لایسنس</span></a></article>
-        </div>
-        <p class="pricing-disclaimer"><span class="en-inline">Prices in both English and Persian are displayed in USD. Payments are accepted in USDT (Tether). The final price shown is the amount payable; any crossed-out price is the original price before discount.</span><span class="fa-inline">قیمت‌ها در هر دو نسخه فارسی و انگلیسی به دلار آمریکا نمایش داده می‌شوند و پرداخت با تتر (USDT) پذیرفته می‌شود. قیمت اصلی خط‌خورده، در صورت درج، مبلغ قبل از تخفیف است و قیمت نهایی مبلغ قابل پرداخت خواهد بود.</span></p>
-      </div>
-    </section>
-
-    <section id="payment" class="payment-section">
-      <div class="wrap">
-        <div class="payment-shell">
-          <div class="payment-heading">
-            <div class="payment-emblem" aria-hidden="true">₮</div>
-            <div class="payment-heading-copy">
-              <div class="kicker"><span class="en-inline">CRYPTO PAYMENTS · LICENSE ACTIVATION</span><span class="fa-inline">پرداخت رمزارزی · فعال‌سازی لایسنس</span></div>
-              <h2><span class="en-inline" data-payment-copy="title">Crypto Payments &amp; License Activation</span><span class="fa-inline" data-payment-copy="title">پرداخت رمزارزی و فعال‌سازی لایسنس</span></h2>
-              <p><span class="en-inline" data-payment-copy="intro">Payment for your PM9 Trade Manager license is accepted via cryptocurrency, including USDT (Tether).</span><span class="fa-inline" data-payment-copy="intro">پرداخت لایسنس PM9 Trade Manager از طریق رمزارز، از جمله USDT (تتر)، پذیرفته می‌شود.</span></p>
-            </div>
-            <div class="crypto-chip"><span class="crypto-dot"></span>USDT <small>TETHER</small></div>
-          </div>
-          <div class="payment-instruction-label"><span class="en-inline" data-payment-copy="stepsLabel">To purchase a license:</span><span class="fa-inline" data-payment-copy="stepsLabel">برای خرید لایسنس:</span></div>
-          <div class="payment-steps">
-            <article class="payment-step"><span class="payment-number">01</span><div><h3><span class="en-inline" data-payment-copy="step1Title">Send your license details</span><span class="fa-inline" data-payment-copy="step1Title">ارسال اطلاعات لایسنس</span></h3><p><span class="en-inline" data-payment-copy="step1">Email us your Hardware ID and the required information displayed on the License page of the software.</span><span class="fa-inline" data-payment-copy="step1">شناسه سخت‌افزاری (Hardware ID) و اطلاعات موردنیاز نمایش‌داده‌شده در صفحه License نرم‌افزار را برای ما ایمیل کنید.</span></p></div></article>
-            <article class="payment-step"><span class="payment-number">02</span><div><h3><span class="en-inline" data-payment-copy="step2Title">Complete the payment</span><span class="fa-inline" data-payment-copy="step2Title">انجام پرداخت</span></h3><p><span class="en-inline" data-payment-copy="step2">Complete the payment and send us the transaction link (TXID).</span><span class="fa-inline" data-payment-copy="step2">پرداخت را انجام دهید و لینک تراکنش (TXID) را برای ما ارسال کنید.</span></p></div></article>
-            <article class="payment-step"><span class="payment-number">03</span><div><h3><span class="en-inline" data-payment-copy="step3Title">Receive your license</span><span class="fa-inline" data-payment-copy="step3Title">دریافت لایسنس</span></h3><p><span class="en-inline" data-payment-copy="step3">After verifying your payment, we will generate and send your license.</span><span class="fa-inline" data-payment-copy="step3">پس از تأیید پرداخت، لایسنس شما صادر و از طریق ایمیل ارسال می‌شود.</span></p></div></article>
-          </div>
-          <div class="payment-contact"><span class="payment-contact-label"><span class="en-inline" data-payment-copy="contactLabel">Contact:</span><span class="fa-inline" data-payment-copy="contactLabel">تماس:</span></span><a data-email-link data-contact-email href="mailto:pm9support@gmail.com">pm9support@gmail.com</a><span class="payment-secure-note"><span class="en-inline" data-payment-copy="secureNote">License is issued after payment verification.</span><span class="fa-inline" data-payment-copy="secureNote">لایسنس پس از تأیید پرداخت صادر می‌شود.</span></span></div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <div class="final-cta">
-          <div class="kicker"><span class="en-inline">MAKE YOUR WORKFLOW YOURS</span><span class="fa-inline">مدیریت معاملات، به سبک خودتان</span></div>
-          <h2><span class="en-inline">Less chart clutter. More control over your trading workflow.</span><span class="fa-inline">چارت منظم‌تر؛ کنترل بیشتر بر فرایند مدیریت معاملات.</span></h2>
-          <p><span class="en-inline">Explore PM9 Trade Manager v<span class="version-value" data-site-version>19.41</span> with the 14-day demo trial, then contact support for license information.</span><span class="fa-inline">امکانات PM9 Trade Manager نسخهٔ <span class="version-value" data-site-version>19.41</span> را با تست دوهفته‌ایٔ دمو بررسی کنید و برای اطلاعات لایسنس با پشتیبانی در ارتباط باشید.</span></p>
-          <div class="final-actions">
-            <a class="btn btn-primary" href="#contact-support"><span class="en-inline">Explore the free trial</span><span class="fa-inline">مشاهده روش تست رایگان</span></a>
-            <a class="btn btn-ghost" data-email-link href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20Purchase%20Enquiry"><span class="en-inline">pm9support@gmail.com</span><span class="fa-inline">ارتباط برای خرید لایسنس</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="footer-top">
-        <a href="#home" class="footbrand"><span class="brandmark">P9</span> PM9 TRADE MANAGER</a>
+<button aria-label="Switch to light theme" class="themeBtn" id="themeToggle" title="Switch theme" type="button">☼</button>
+<a class="btn btn-primary" href="#contact-support">Try PM9 free</a>
+<button aria-expanded="false" aria-label="Open menu" class="menuBtn" id="menuToggle" type="button">☰</button>
 </div>
-      <div class="fineprint"><strong><span class="en-inline">Risk disclosure:</span><span class="fa-inline">سلب مسئولیت ریسک:</span></strong> <span class="en-inline">PM9 is a trade-management utility, not an investment service or a trading strategy. It does not guarantee profits, prevent losses or guarantee compliance with any broker or proprietary trading firm's rules. Trading involves significant risk. You are responsible for order settings, position sizing and monitoring your account. Broker execution, symbol specifications, slippage and terminal permissions may affect results.</span><span class="fa-inline">PM9 یک ابزار مدیریت معاملات است، نه سرویس سرمایه‌گذاری یا استراتژی معاملاتی. این محصول سود را تضمین نمی‌کند، مانع قطعی زیان نمی‌شود و رعایت قوانین هیچ بروکر یا شرکت پراپی را تضمین نمی‌کند. معامله‌گری با ریسک قابل توجه همراه است. تنظیم سفارش‌ها، حجم معاملات و پایش حساب بر عهدهٔ کاربر است. نحوهٔ اجرای بروکر، مشخصات نماد، لغزش قیمت و مجوزهای ترمینال می‌توانند بر نتیجه اثر بگذارند.</span></div>
-      <div class="fineprint">© <span id="year"></span> PM9 Trade Manager · v<span class="version-value" data-site-version>19.41</span> · <span class="en-inline">All rights reserved.</span><span class="fa-inline">تمام حقوق محفوظ است.</span></div>
-    </div>
-  </footer>
-  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">↑</button>
-  <script>
-    (() => {
-      const body = document.body;
-      const root = document.documentElement;
-      const langToggle = document.getElementById('langToggle');
-      const menuToggle = document.getElementById('menuToggle');
-      const navlinks = document.getElementById('navlinks');
-      const year = document.getElementById('year');
-      const backToTop = document.getElementById('backToTop');
-      const DEFAULT_CONFIG = {
-        version: '19.41', contactEmail: 'pm9support@gmail.com', telegramUrl: '',
-        pricing: { en: { monthly:19, annual:149, lifetime:349, monthlyOriginal:'', annualOriginal:'', lifetimeOriginal:'' }, fa: { monthly:19, annual:149, lifetime:349, monthlyOriginal:'', annualOriginal:'', lifetimeOriginal:'' } },
-        payment: {
-          en: { title:'Crypto Payments & License Activation', intro:'Payment for your PM9 Trade Manager license is accepted via cryptocurrency, including USDT (Tether).', stepsLabel:'To purchase a license:', step1Title:'Send your license details', step1:'Email us your Hardware ID and the required information displayed on the License page of the software.', step2Title:'Complete the payment', step2:'Complete the payment and send us the transaction link (TXID).', step3Title:'Receive your license', step3:'After verifying your payment, we will generate and send your license.', contactLabel:'Contact:', secureNote:'License is issued after payment verification.' },
-          fa: { title:'پرداخت رمزارزی و فعال‌سازی لایسنس', intro:'پرداخت لایسنس PM9 Trade Manager از طریق رمزارز، از جمله USDT (تتر)، پذیرفته می‌شود.', stepsLabel:'برای خرید لایسنس:', step1Title:'ارسال اطلاعات لایسنس', step1:'شناسه سخت‌افزاری (Hardware ID) و اطلاعات موردنیاز نمایش‌داده‌شده در صفحه License نرم‌افزار را برای ما ایمیل کنید.', step2Title:'انجام پرداخت', step2:'پرداخت را انجام دهید و لینک تراکنش (TXID) را برای ما ارسال کنید.', step3Title:'دریافت لایسنس', step3:'پس از تأیید پرداخت، لایسنس شما صادر و از طریق ایمیل ارسال می‌شود.', contactLabel:'تماس:', secureNote:'لایسنس پس از تأیید پرداخت صادر می‌شود.' }
-        }
-      };
-      let siteConfig = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
+</div>
+</header>
+<main id="home">
+<div class="wrap hero">
+<div class="hero-copy">
+<div class="eyebrow"><span class="pulse"></span>A practical trade-management panel for MT5</div>
+<h1>Trade management,<br/><span class="gradient-text">right on your chart.</span></h1>
+<div class="audience-line">For scalpers, active traders and prop traders</div>
+<p>Manage open positions, place visual pending orders, monitor configurable limits and review trading performance — all from a flexible panel inside MetaTrader 5.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#contact-support">Start the 14-day demo trial<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-ghost" data-email-link="" href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20License%20Enquiry">Ask about a license</a>
+</div>
+<div class="microtrust">
+<span><b class="check">✓</b>English interface</span>
+<span><b class="check">✓</b>5 customizable themes</span>
+<span><b class="check">✓</b>14-day demo trial</span>
+</div>
+</div>
+<div aria-label="Actual PM9 TradeManager interface screenshot" class="hero-art">
+<div class="glow"></div>
+<figure class="hero-screenshot">
+<a class="shot-link" href="assets/PM9-Panel-English.webp" rel="noopener" target="_blank">
+<img alt="PM9 TradeManager panel screenshot" class="language-shot" decoding="async" fetchpriority="high" src="assets/PM9-Panel-English.webp"/>
+</a>
+<figcaption>
+PM9 TradeManager interface · v<span class="version-value" data-site-version="">19.41</span>
+<span class="shot-caption-pill">MT5 DESKTOP</span>
+</figcaption>
+</figure>
+</div>
+</div>
+<div class="trustbar"><div class="wrap trustgrid">
+<div class="trustitem"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="4"></rect><path d="M8 22h8m-4-4v4M7 9h4m-4 4h7"></path></svg>MetaTrader 5 Expert Advisor</div>
+<div class="trustitem"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"></path><path d="M8 3v4m8 3v4m-8 3v4"></path></svg>Floating, flexible panel</div>
+<div class="trustitem"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M12 3v18m-8-9h16"></path><circle cx="12" cy="12" r="9"></circle></svg>Manual control + smart checks</div>
+<div class="trustitem"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M5 3h10l4 4v14H5z"></path><path d="M15 3v5h5M8 13h8M8 17h8"></path></svg>Detailed exportable reports</div>
+</div></div>
+<section class="screenshot-section" id="screenshots">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">INSIDE PM9</div>
+<h2>See the tools as they appear in MT5.</h2>
+<p>A closer look at the panel, pending-order builder, statistics and trade reports.</p>
+</div>
+<div class="screenshot-grid">
+<figure class="screenshot-card pending">
+<div class="shot-stage">
+<a class="shot-link" href="assets/PM9-Pending-English-Clean-2x.png" rel="noopener" target="_blank">
+<img alt="PM9 visual pending-order builder in English" class="language-shot" decoding="async" loading="lazy" src="assets/PM9-Pending-English-Clean-2x.png"/>
+</a>
+</div>
+<figcaption class="shot-info">
+<div class="shot-kicker">01 · VISUAL ORDER BUILDER</div>
+<h3>Build pending orders directly on the chart.</h3>
+<p>Adjust Entry, SL and TP using the draggable chart markers. Review the estimated loss, profit and R/R before placing the order.</p>
+<a class="shot-zoom shot-link" href="assets/PM9-Pending-English-Clean-2x.png" rel="noopener" target="_blank">Open full-size screenshot</a>
+</figcaption>
+</figure>
+<figure class="screenshot-card">
+<div class="shot-stage">
+<a class="shot-link" href="assets/PM9-Statistics-English-Clean-2x.png" rel="noopener" target="_blank">
+<img alt="PM9 trading statistics window in English" class="language-shot" decoding="async" loading="lazy" src="assets/PM9-Statistics-English-Clean-2x.png"/>
+</a>
+</div>
+<figcaption class="shot-info">
+<div class="shot-kicker">02 · TRADING STATISTICS</div>
+<h3>Daily and full-history statistics.</h3>
+<p>Review trade count, wins and losses, win rate, net P/L, and the best and worst trades.</p>
+<a class="shot-zoom shot-link" href="assets/PM9-Statistics-English-Clean-2x.png" rel="noopener" target="_blank">Open full-size screenshot</a>
+</figcaption>
+</figure>
+<figure class="screenshot-card">
+<div class="shot-stage">
+<a class="shot-link" href="assets/PM9-Report-English-Clean-2x.png" rel="noopener" target="_blank">
+<img alt="PM9 detailed trade report in English" class="language-shot" decoding="async" loading="lazy" src="assets/PM9-Report-English-Clean-2x.png"/>
+</a>
+</div>
+<figcaption class="shot-info">
+<div class="shot-kicker">03 · DETAILED TRADE REPORT</div>
+<h3>A structured review of your trading history.</h3>
+<p>See entry and exit details, volume, net result, duration and exit reason in a browser-ready report.</p>
+<a class="shot-zoom shot-link" href="assets/PM9-Report-English-Clean-2x.png" rel="noopener" target="_blank">Open full-size screenshot</a>
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="screenshot-section pm9-new-tools" id="new-tools">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">THE LATEST IN PM9</div>
+<h2>More market context. More control.</h2>
+<p>Explore the built-in Trading Sessions panel and the Forex Factory economic calendar — both available directly from your PM9 workflow.</p>
+</div>
+<div class="screenshot-grid pm9-new-grid">
+<figure class="screenshot-card pm9-new-card">
+<div class="shot-stage">
+<a class="shot-link" href="assets/PM9-Sessions-English.webp" rel="noopener" target="_blank">
+<img alt="PM9 Trading Sessions panel in English" class="language-shot" decoding="async" loading="lazy" src="assets/PM9-Sessions-English.webp"/>
+</a>
+</div>
+<figcaption class="shot-info">
+<div class="shot-kicker">NEW · TRADING SESSIONS</div>
+<h3>Know which sessions are active.</h3>
+<p>Track Sydney, Tokyo, London and New York with live session times, remaining time and overlap information. Switch between system time and the available time display.</p>
+<a class="shot-zoom shot-link" href="assets/PM9-Sessions-English.webp" rel="noopener" target="_blank">Open full-size screenshot</a>
+</figcaption>
+</figure>
+<figure class="screenshot-card pm9-new-card">
+<div class="shot-stage">
+<a class="shot-link" href="assets/PM9-ForexFactory-English.webp" rel="noopener" target="_blank">
+<img alt="Forex Factory economic calendar panel in English" class="language-shot" decoding="async" loading="lazy" src="assets/PM9-ForexFactory-English.webp"/>
+</a>
+</div>
+<figcaption class="shot-info">
+<div class="shot-kicker">NEW · FOREX FACTORY CALENDAR</div>
+<h3>Keep an eye on the day's economic events.</h3>
+<p>View scheduled economic releases with currency filters, event times, actual figures, forecasts and previous readings in a dedicated panel.</p>
+<a class="shot-zoom shot-link" href="assets/PM9-ForexFactory-English.webp" rel="noopener" target="_blank">Open full-size screenshot</a>
+</figcaption>
+</figure>
+</div>
+<div class="pm9-update-strip">
+<div><span class="pm9-update-label">ALSO IMPROVED</span>
+<h3>A more refined trading workflow.</h3>
+<p>Previous trading days’ High/Low levels on the chart · quick Stop Loss and Take Profit adjustment with up/down arrows and pre-set pip steps · automatic SL/TP activation after a user-defined profit trigger in points · independent position management · multiple visual themes · live broker clock with seconds · performance improvements.</p>
+</div>
+<div class="pm9-update-badge"><strong>14</strong><span>DAYS FREE</span></div>
+</div>
+</div>
+</section>
+<section id="features">
+<div class="wrap">
+<div class="section-head"><div class="kicker">ONE PANEL · MANY WORKFLOWS</div>
+<h2>Everything you need to manage a trade</h2>
+<p>Built around the practical actions traders repeat every session — from adjusting a position to reviewing the day.</p>
+</div>
+<div class="feature-grid">
+<article class="feature-card"><div class="iconbox">◉</div><h3>Live position overview</h3><p>See symbol, Buy/Sell direction, lot size, floating profit or loss and a live holding timer for every managed position. Each row keeps the key actions beside the trade.</p><span class="tag">LIVE POSITION CONTROL</span></article>
+<article class="feature-card"><div class="iconbox">↗</div><h3>Fast market Buy / Sell</h3><p>Send Buy or Sell from the panel, see the current Bid/Ask price, adjust the lot size and configure a cooldown between entries. Useful for fast workflows, while the trader remains in control of each order.</p><span class="tag">FAST SCALP WORKFLOW</span></article>
+<article class="feature-card"><div class="iconbox">⌖</div><h3>Visual pending-order builder</h3><p>Drag Entry, Stop Loss and Take Profit markers on the chart. Review estimated monetary loss, profit and R/R before placing Buy Limit, Buy Stop, Sell Limit or Sell Stop orders. Broker Stop/Freeze distance rules are checked before submission.</p><span class="tag">DRAG · REVIEW · PLACE</span></article>
+<article class="feature-card"><div class="iconbox">½</div><h3>One-tap Half Close — with a loss confirmation</h3><p>When a position is profitable, one click closes approximately half its volume, adjusted to the broker's lot step and minimum. When it is losing, the first click asks for confirmation and a second click within three seconds executes the partial close.</p><span class="tag">PROFIT: ONE CLICK · LOSS: CONFIRM</span></article>
+<article class="feature-card"><div class="iconbox">⇧</div><h3>Break-even and Take Profit controls</h3><p>Set the BE offset, TP distance and trail step in the EA inputs. A click on BE moves SL to the configured offset from entry; a click on TP places the configured target. Further clicks advance the levels by the trail step. The action is manual: PM9 does not silently trail the position in the background.</p><span class="tag">CONFIGURED POINT OFFSETS</span></article>
+<article class="feature-card"><div class="iconbox">⌃</div><h3>Previous Days’ High &amp; Low Levels</h3><p>Display the High and Low levels of previous trading days directly on the chart. Use recent daily price extremes as a clear visual reference while reviewing the current market.</p><span class="tag">PREVIOUS-DAY PRICE LEVELS</span></article>
+<article class="feature-card"><div class="iconbox">↕</div><h3>Quick SL/TP Adjustment by Pip Steps</h3><p>Set your preferred pip step in advance, then use the up and down arrow controls to move Stop Loss and Take Profit levels quickly in the configured increments.</p><span class="tag">PRE-SET PIP INCREMENTS</span></article>
+<article class="feature-card"><div class="iconbox">⚡</div><h3>Profit-Triggered Automatic SL/TP</h3><p>Choose the profit trigger in points and configure the Stop Loss and Take Profit distances. When a position reaches your specified profit threshold, PM9 automatically applies the configured SL and TP levels.</p><span class="tag">USER-DEFINED PROFIT TRIGGER</span></article>
+<article class="feature-card"><div class="iconbox">▥</div><h3>Daily and all-history statistics</h3><p>Review trade count, wins/losses, win rate, net result, best trade and worst trade for the selected day and the available account history.</p><span class="tag">PERFORMANCE REVIEW</span></article>
+<article class="feature-card"><div class="iconbox">◷</div><h3>Position timer for short-hold rules</h3><p>For the first 60 seconds, the row shows a countdown; the final 10 seconds switch to a warning color. At 60 seconds the display turns green and continues as elapsed minutes and seconds. A visual reminder for traders monitoring minimum holding periods.</p><span class="tag">60-SECOND VISUAL CUE</span></article>
+<article class="feature-card"><div class="iconbox">◫</div><h3>Hourly chart markers</h3><p>Toggle vertical dashed lines at each broker-hour boundary. Use the visual time grid to observe price behaviour around session changes and recurring hourly windows — it is a reference, not a market prediction.</p><span class="tag">HOURLY TIME CONTEXT</span></article>
+<article class="feature-card"><div class="iconbox">⌁</div><h3>Hide and lock chart drawings</h3><p>Hide supported user-drawn trend, trend-by-angle, horizontal, vertical and channel lines when the chart gets crowded, then show them again. Toggle drawing selectability to avoid accidentally selecting or moving objects while working.</p><span class="tag">CLEAN CHART · PROTECTED DRAWINGS</span></article>
+<article class="feature-card"><div class="iconbox">◉</div><h3>Sounds and MT5 notifications</h3><p>Choose separate sounds for opening and closing positions, TP, SL, pending activation and risk warnings. Optional Push and Email notifications use the notification settings configured in MetaTrader 5.</p><span class="tag">SOUND · PUSH · EMAIL</span></article>
+<article class="feature-card"><div class="iconbox">▤</div><h3>Detailed trade reports</h3><p>Review entry and exit time, prices, direction, volume, duration, net P/L and close reason. Manual exits are distinguished from Stop Loss and Take Profit. The HTML report opens in a browser and can be printed or saved as PDF.</p><span class="tag">HTML · PRINT / PDF</span></article>
+</div>
+</div>
+</section>
+<section id="position-tools">
+<div class="wrap">
+<div class="section-head"><div class="kicker">MORE CONTROL WHEN THE MARKET MOVES FAST</div>
+<h2>Set your boundaries before emotion takes over.</h2>
+<p>In volatile moments, repeated entries and oversized positions can happen quickly. PM9 lets you define limits in advance and checks new orders sent through its own panel against those limits.</p>
+</div>
+<div class="detail-grid">
+<article class="detail-card"><div class="detail-kicker">01 · EXPOSURE LIMITS</div><h3>Three separate limits for position exposure</h3><p>Set the maximum lot size for each new position, the maximum combined lots across managed positions and pending orders, and the maximum number of open positions. You can also cap the risk-percentage value entered in the panel. If a new order would exceed a configured limit, PM9 rejects the order submitted from the panel and shows an alert.</p><div class="detail-note"><strong>Why it matters:</strong> Pre-set limits can act as practical guardrails during high-volatility periods, when the urge to add another trade or increase size may be stronger. They do not eliminate emotional decisions or control orders placed outside PM9.</div></article>
+<article class="detail-card"><div class="detail-kicker">02 · HOLDING-TIME AWARENESS</div><h3>A 60-second visual timer in every position row</h3><p>The timer counts down during the first minute. Its color becomes more urgent in the final 10 seconds, then turns green at 60 seconds and switches to elapsed time. Useful for traders monitoring minimum holding periods set by some brokers or prop firms.</p><div class="timer-demo"><span class="timer-pill">00:25</span><span class="timer-pill warn">00:08</span><span class="timer-pill ready">1:00+</span></div></article>
+<article class="detail-card"><div class="detail-kicker">03 · PARTIAL CLOSE</div><h3>Take partial profit, with an extra check when in loss</h3><p>A profitable position can be half-closed with one click. If the position is negative, PM9 changes the button to a confirmation state; click again within three seconds to confirm. The partial volume is adjusted to the symbol's minimum lot and volume step.</p></article>
+<article class="detail-card"><div class="detail-kicker">04 · MANUAL BE / TP</div><h3>Quick BE and TP actions for active scalping</h3><p>Set the BE offset (positive or negative points), TP distance and trail step in the EA inputs. A click on BE moves SL to the configured offset from entry; a click on TP places the configured target. Further clicks advance the level by the trail step. The action is manual, not automatic background trailing.</p><div class="detail-note">Market Buy/Sell orders from PM9 are sent without an initial SL/TP. Set your protection after entry using the row controls or MT5.</div></article>
+<article class="detail-card"><div class="detail-kicker">05 · HOURLY CONTEXT</div><h3>See the chart divided into broker-hour intervals</h3><p>Hourly Lines draws a vertical dashed marker at each broker-hour boundary. This makes it easier to review what happened around session transitions and recurring hourly windows in your own chart history. It provides context only and does not forecast news or price volatility.</p><div aria-hidden="true" class="hourly-visual"><span>08:00</span><i></i><span>09:00</span><i></i><span>10:00</span><i></i><span>11:00</span><i></i><span>12:00</span></div></article>
+<article class="detail-card"><div class="detail-kicker">06 · CHART CLEANUP</div><h3>Hide the noise. Lock the drawings.</h3><p>Hide Lines temporarily hides supported user-drawn trend, trend-by-angle, horizontal, vertical and channel objects while leaving PM9's hourly and pending-order lines visible. Drawing Selectability lets you disable object selection to reduce accidental clicks, moves or deletions.</p></article>
+</div>
+<div class="warning-note" style="max-width:900px;margin:20px auto 0"><strong>Timing note:</strong> In v<span data-site-version="">19.41</span>, reports highlight closed trades shorter than 60 seconds and distinguish manual exits from TP/SL exits. There is no separate 30-second report category in this build.</div>
+</div>
+</section>
+<section id="risk">
+<div class="wrap">
+<div class="dd-panel">
+<div>
+<div class="kicker">PROP-STYLE DAILY DRAWDOWN GUARD</div>
+<h2>Know your daily limit.<br/>Keep it in view.</h2>
+<p>Set a daily drawdown percentage. PM9 calculates the corresponding money limit from the balance at the broker's day start and keeps that baseline fixed for the 24-hour trading day. The panel displays the daily net result and changes its visual warning state as the limit is approached or reached.</p>
+<ul class="bullet-list">
+<li><span class="tick">✓</span>Uses realized results and current floating P/L in its daily net calculation.</li>
+<li><span class="tick">✓</span>The baseline resets at broker midnight and remains fixed for the day.</li>
+<li><span class="tick">✓</span>Blocks new market and pending orders submitted through PM9 after the configured limit is breached.</li>
+</ul>
+<div class="warning-note"><strong>Important:</strong> The guard is a monitor and order-entry gate. It does not automatically close existing positions or remove orders placed outside PM9.</div>
+</div>
+<div class="dd-process">
+<div class="dd-process-title">How the daily guard works</div>
+<div class="dd-stage"><div class="dd-stage-num">01</div><div><b>Broker-day baseline</b><span>The starting balance is captured at the broker's day start and held for that 24-hour period.</span></div></div>
+<div class="dd-stage"><div class="dd-stage-num">02</div><div><b>Daily net result</b><span>Realized results and the floating P/L of open positions are included in the calculation.</span></div></div>
+<div class="dd-stage"><div class="dd-stage-num">03</div><div><b>Warning and entry restriction</b><span>At the configured limit, PM9 warns and rejects new Market and Pending orders submitted through PM9.</span></div></div>
+</div>
+</div>
+</div>
 
-      function mergeConfig(base, incoming) {
-        const result = JSON.parse(JSON.stringify(base));
-        if (!incoming || typeof incoming !== 'object') return result;
-        if (typeof incoming.version === 'string' && incoming.version.trim()) result.version = incoming.version.trim();
-        if (typeof incoming.contactEmail === 'string') result.contactEmail = incoming.contactEmail.trim();
-        if (typeof incoming.telegramUrl === 'string') result.telegramUrl = incoming.telegramUrl.trim();
-        for (const lang of ['en','fa']) {
-          if (incoming.pricing && incoming.pricing[lang]) {
-            for (const key of ['monthly','annual','lifetime']) {
-              const value = incoming.pricing[lang][key];
-              // Empty sale-price fields keep the USD defaults; numeric values override them.
-              if (value !== '' && value !== null && value !== undefined && Number.isFinite(Number(value)) && Number(value) >= 0) {
-                result.pricing[lang][key] = Number(value);
-              }
-            }
-            for (const key of ['monthlyOriginal','annualOriginal','lifetimeOriginal']) {
-              const value = incoming.pricing[lang][key];
-              if (value === '' || value === null || value === undefined) result.pricing[lang][key] = '';
-              else if (Number.isFinite(Number(value)) && Number(value) >= 0) result.pricing[lang][key] = Number(value);
-            }
-          }
-          if (incoming.payment && incoming.payment[lang]) {
-            for (const key of ['title','intro','stepsLabel','step1Title','step1','step2Title','step2','step3Title','step3','contactLabel','secureNote']) {
-              if (typeof incoming.payment[lang][key] === 'string') result.payment[lang][key] = incoming.payment[lang][key];
-            }
-          }
-        }
-        return result;
-      }
-      function formatPrice(value, lang) {
-        if (value === '' || value === null || value === undefined || !Number.isFinite(Number(value))) return '';
-        const locale = lang === 'fa' ? 'fa-IR' : 'en-US';
-        const digits = new Intl.NumberFormat(locale, {maximumFractionDigits:2}).format(Number(value));
-        return '$' + digits;
-      }
-      function renderPrices() {
-        const lang = body.classList.contains('is-fa') ? 'fa' : 'en';
-        const data = siteConfig.pricing[lang];
-        document.querySelectorAll('[data-price-value]').forEach(el => {
-          const key = el.dataset.priceValue;
-          let value = data[key];
-          // Persian pricing defaults to the same USD price as English until separately overridden.
-          if ((value === '' || value === null || value === undefined) && lang === 'fa') value = siteConfig.pricing.en[key];
-          const formatted = formatPrice(value, lang);
-          el.textContent = formatted || (lang === 'fa' ? 'برای دریافت قیمت، به پشتیبانی ایمیل دهید' : 'Email support for pricing');
-          el.classList.toggle('price-unavailable', !formatted);
-          const card = el.closest('.price-card');
-          const originalEl = card?.querySelector('[data-price-original]');
-          if (originalEl) {
-            const original = formatPrice(data[key + 'Original'], lang);
-            originalEl.textContent = original;
-            originalEl.hidden = !original;
-            originalEl.setAttribute('aria-label', lang === 'fa' ? 'قیمت قبل از تخفیف' : 'Original price before discount');
-          }
-          const unitEl = card?.querySelector('[data-price-unit]');
-          if (unitEl) unitEl.textContent = lang === 'fa' ? 'دلار' : 'USD';
-        });
-      }
-      function applyPaymentCopy() {
-        const lang = body.classList.contains('is-fa') ? 'fa' : 'en';
-        const activeClass = lang === 'fa' ? '.fa-inline[data-payment-copy]' : '.en-inline[data-payment-copy]';
-        const copy = siteConfig.payment && siteConfig.payment[lang] ? siteConfig.payment[lang] : DEFAULT_CONFIG.payment[lang];
-        document.querySelectorAll(activeClass).forEach(el => {
-          const key = el.dataset.paymentCopy;
-          if (copy && typeof copy[key] === 'string') el.textContent = copy[key];
-        });
-      }
-      function isMobileMailDevice() {
-        const ua = navigator.userAgent || '';
-        return /Android|iPhone|iPad|iPod|IEMobile|Windows Phone|BlackBerry/i.test(ua)
-          || (navigator.userAgentData && navigator.userAgentData.mobile === true)
-          || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
-      }
+</section>
+<section id="workspace">
+<div class="wrap">
+<div class="split">
+<div class="split-copy">
+<div class="kicker">PERSONALIZE YOUR WORKSPACE</div>
+<h2>A panel that adapts to your workflow.</h2>
+<p>Move the panel anywhere on the chart, resize it, collapse it to a compact header, and keep your preferred layout between sessions. Switch language and theme directly from the panel.</p>
+<div class="theme-row">
+<span class="theme-pill">Dark Pro</span><span class="theme-pill">Midnight Blue</span><span class="theme-pill">Trading Classic</span><span class="theme-pill">Minimal Light</span><span class="theme-pill">Frosted Glass</span>
+</div>
+</div>
+<div class="workspace-tiles">
+<div class="workspace-tile"><b>Flexible layout</b><span>Drag, resize, collapse and reopen the floating panel.</span></div>
+<div class="workspace-tile"><b>Language &amp; typography</b><span>Switch between Persian and English and adjust font preferences.</span></div>
+<div class="workspace-tile"><b>Trade scope</b><span>Manage all symbols or the current chart symbol, with an optional Magic Number filter.</span></div>
+</div>
+</div>
+</div>
+</section>
+<section class="report-section" id="reports">
+<div class="wrap">
+<div class="section-head"><div class="kicker">SEE THE DETAIL</div>
+<h2>A clearer picture of your trading day</h2>
+<p>PM9 turns the account's available trade history into a structured review — not just a profit number.</p>
+</div>
+<div class="report-grid">
+<article class="report-card"><div class="iconbox"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h4"></path></svg></div><h3>Metrics at a glance</h3><p>Today and all-time summaries include:</p><ul><li>Total closed trades, wins and losses</li><li>Win rate and net P/L</li><li>Best and worst trade</li></ul></article>
+<article class="report-card"><div class="iconbox"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M5 3h14v18H5zM8 7h8M8 11h8M8 15h4"></path><path d="M15 18h2"></path></svg></div><h3>Trade-by-trade review</h3><p>Each position is consolidated into one detailed row with:</p><ul><li>Entry/exit times and prices</li><li>Symbol, direction, volume and net result</li><li>Holding duration and exit reason</li></ul></article>
+<article class="report-card"><div class="iconbox"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h12v18H6zM9 7h6M9 11h6M9 15h4"></path><path d="M3 7v14h12"></path></svg></div><h3>Flexible date &amp; sorting</h3><p>Choose a date in the Jalali or Gregorian calendar, then sort the exported list by time, profit, loss, open positions or wins/losses.</p></article>
+<article class="report-card"><div class="iconbox"><svg fill="none" stroke="currentColor" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v5h5M9 13h7M9 17h7"></path><path d="M3 7v14h12"></path></svg></div><h3>Web page &amp; PDF-ready output</h3><p>Generate a detailed HTML report and open it in the default browser. The print layout is designed for saving or printing as PDF.</p></article>
+</div>
+<div class="warning-note" style="max-width:860px;margin:18px auto 0"><strong>Sub-minute visibility:</strong> Closed trades under 60 seconds are visually flagged in reports — manual exits are distinguished from TP/SL exits. This is a reporting aid, not an automatic broker-rule enforcement feature.</div>
+</div>
+</section>
+<section id="trial">
+<div class="wrap">
+<div class="section-head"><div class="kicker">GET STARTED</div>
+<h2>Try the full workflow on a demo account</h2>
+<p>The source version includes a self-starting 14-day trial for demo accounts. No trial license file is needed to begin the demo trial.</p>
+</div>
+<div class="steps">
+<article class="step"><h3>Install PM9 in MT5 Desktop</h3><p>Download the PM9 Expert Advisor from the official PM9 Telegram channel, then add it to MetaTrader 5 and attach it to your chart.</p></article>
+<article class="step"><h3>Run it on a demo account</h3><p>The 14-day trial starts automatically on its first run on a demo account. Explore the panel and its tools in a simulated environment.</p></article>
+<article class="step"><h3>Request your license</h3><p>For a paid license, contact PM9 support. Activation is linked to the device code, authorized account number(s) and broker server name(s).</p></article>
+</div>
+<div class="trial-box">
+<div><h3>Your 14-day trial starts on demo — not on a real account.</h3><p>A real account without a valid paid license remains locked. The free trial is intended for demo testing only.</p></div>
+<a class="btn btn-primary" href="#contact-support">Go to download &amp; support<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+<section id="contact">
+<div class="wrap">
+<div class="section-head"><div class="kicker">DOWNLOAD · UPDATES · SUPPORT</div>
+<h2>Get the trial and stay in touch with PM9.</h2>
+<p>The 14-day trial starts automatically on a demo account. Use the Telegram channel for the EA download and release updates; contact support for purchase and license questions.</p>
+</div>
+<div class="contact-grid">
+<article class="contact-card" id="contact-support"><div class="iconbox">✉</div><h3>Contact support</h3><p>For license enquiries, pricing, activation and technical support.</p><span class="contact-address" data-contact-email="">pm9support@gmail.com</span><a class="btn btn-ghost" data-email-link="" href="mailto:pm9support@gmail.com">Email PM9 support</a></article>
+<article class="contact-card"><div class="iconbox">➤</div><h3>Download &amp; release updates</h3><p>Download PM9 and follow release announcements from the official Telegram channel.</p><a class="btn btn-primary is-disabled" data-telegram-link="" href="#contact" rel="noopener" target="_blank">Open PM9 Telegram channel</a><div class="pricing-contact-note" data-telegram-pending="">Telegram link will be added in the Admin panel.</div></article>
+</div>
+<div class="trial-box"><div><h3>Remember: the free 14-day trial is for demo accounts.</h3><p>A real account requires a valid paid license. PM9 is a management tool, not a strategy or profit guarantee.</p></div><a class="btn btn-ghost" href="#pricing">View license options</a></div>
+</div>
+</section>
+<section id="faq">
+<div class="wrap">
+<div class="section-head"><div class="kicker">CLEAR &amp; TRANSPARENT</div>
+<h2>Frequently asked questions</h2>
+</div>
+<div class="faq">
+<details><summary>Does PM9 automatically close my positions when daily drawdown is reached?</summary><p>No. The daily guard monitors net daily results, warns when the configured limit is touched and blocks new market or pending orders submitted through PM9. It does not automatically close existing positions or cancel orders placed outside PM9.</p></details>
+<details><summary>Are Stop Loss and Take Profit automatically attached to one-click market orders?</summary><p>No. The current source sends PM9 one-click market orders with no initial SL or TP. You can use the position-row BE and TP controls to set or adjust those levels afterwards, or manage them directly through MT5.</p></details>
+<details><summary>Does percentage-based risk sizing guarantee my maximum loss?</summary><p>No. The risk input is used to estimate a position size using PM9's internal reference-price-move model. It is not a guarantee of the final loss. Actual risk depends on your Stop Loss, symbol specifications, spread, slippage, execution and broker conditions.</p></details>
+<details><summary>Which pending order types can I create with the visual builder?</summary><p>The builder places Buy Limit, Buy Stop, Sell Limit and Sell Stop orders. It validates entry, SL and TP distances against the broker's minimum stop/freeze levels before sending the order.</p></details>
+<details><summary>Can PM9 manage positions on multiple symbols?</summary><p>Yes. The “Manage all symbols” setting can include positions across symbols, or you can restrict PM9 to the current chart symbol. A Magic Number filter is also available.</p></details>
+<details><summary>How do reports become PDF files?</summary><p>PM9 generates a detailed HTML report and opens it in the default browser. Use the browser's Print command and choose “Save as PDF” to create a PDF copy.</p></details>
+<details><summary>What platform is required?</summary><p>PM9 is an Expert Advisor for MetaTrader 5 Desktop. This build uses Windows system APIs for certain integrations such as hardware identification, clipboard operations and opening report pages, so a Windows desktop environment is the intended platform.</p></details>
+</div>
+</div>
+</section>
+<section class="pricing-section" id="pricing">
+<div class="wrap">
+<div class="section-head"><div class="kicker">SIMPLE LICENSE OPTIONS</div>
+<h2>Choose the PM9 license that fits your workflow.</h2>
+<p>Three license durations. Contact support to arrange purchase and activation.</p>
+</div>
+<div class="pricing-grid">
+<article class="price-card featured lifetime-card"><div aria-hidden="true" class="price-icon">∞</div><div class="price-label">LIFETIME</div><h3>Lifetime License</h3><div class="price-sub">One-time payment</div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="lifetime" hidden=""></del><strong data-price-value="lifetime">$349</strong></div><small data-price-unit="">USD</small></div><div class="price-note">No annual renewal.</div><ul><li>Permanent license validity</li><li>PM9 trade-management tools</li><li>Use up to 5 MT5 trading accounts (demo and/or real) on one licensed computer — for example, 2 demo + 3 real accounts. The license remains bound to that system.</li></ul><a class="btn btn-primary" data-purchase-link="" data-umami-event="license_request" data-umami-event-plan="lifetime" href="mailto:pm9support@gmail.com?subject=PM9%20Lifetime%20License">Request a License</a></article>
+<article class="price-card annual-card"><div aria-hidden="true" class="price-icon">◆</div><div class="price-label">ANNUAL LICENSE</div><h3>Annual License</h3><div class="price-sub">12 months of access</div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="annual" hidden=""></del><strong data-price-value="annual">$149</strong></div><small data-price-unit="">USD</small></div><div class="price-note">Billed once for 12 months of access.</div><ul><li>12-month license validity</li><li>Full PM9 feature access</li><li>Renew when the term ends</li><li>Use up to 2 active MT5 trading accounts (demo and/or real) on one licensed computer.</li></ul><a class="btn btn-ghost" data-purchase-link="" data-umami-event="license_request" data-umami-event-plan="annual" href="mailto:pm9support@gmail.com?subject=PM9%20Annual%20License">Request a License</a></article>
+<article class="price-card monthly-card"><div aria-hidden="true" class="price-icon">◷</div><div class="price-label">MONTHLY</div><h3>1-month license</h3><div class="price-sub">A shorter commitment</div><div class="price-now"><div class="price-stack"><del class="price-was" data-price-original="monthly" hidden=""></del><strong data-price-value="monthly">$19</strong></div><small data-price-unit="">USD</small></div><div class="price-note">Valid for one month.</div><ul><li>1-month license validity</li><li>Full PM9 feature access</li><li>Renew monthly as needed</li><li>Use up to 1 active MT5 trading account (demo and/or real) on one licensed computer.</li></ul><a class="btn btn-ghost" data-purchase-link="" data-umami-event="license_request" data-umami-event-plan="monthly" href="mailto:pm9support@gmail.com?subject=PM9%20Monthly%20License">Request a License</a></article>
+</div>
+<p class="pricing-disclaimer">Prices in both English and Persian are displayed in USD. Payments are accepted in USDT (Tether). The final price shown is the amount payable; any crossed-out price is the original price before discount.</p>
+</div>
+</section>
+<section class="payment-section" id="payment">
+<div class="wrap">
+<div class="payment-shell">
+<div class="payment-heading">
+<div aria-hidden="true" class="payment-emblem">₮</div>
+<div class="payment-heading-copy">
+<div class="kicker">CRYPTO PAYMENTS · LICENSE ACTIVATION</div>
+<h2><span data-payment-copy="title">Crypto Payments &amp; License Activation</span></h2>
+<p><span data-payment-copy="intro">Payment for your PM9 Trade Manager license is accepted via cryptocurrency, including USDT (Tether).</span></p>
+</div>
+<div class="crypto-chip"><span class="crypto-dot"></span>USDT <small>TETHER</small></div>
+</div>
+<div class="payment-instruction-label"><span data-payment-copy="stepsLabel">To purchase a license:</span></div>
+<div class="payment-steps">
+<article class="payment-step"><span class="payment-number">01</span><div><h3><span data-payment-copy="step1Title">Send your license details</span></h3><p><span data-payment-copy="step1">Email us your Hardware ID and the required information displayed on the License page of the software.</span></p></div></article>
+<article class="payment-step"><span class="payment-number">02</span><div><h3><span data-payment-copy="step2Title">Complete the payment</span></h3><p><span data-payment-copy="step2">Complete the payment and send us the transaction link (TXID).</span></p></div></article>
+<article class="payment-step"><span class="payment-number">03</span><div><h3><span data-payment-copy="step3Title">Receive your license</span></h3><p><span data-payment-copy="step3">After verifying your payment, we will generate and send your license.</span></p></div></article>
+</div>
+<div class="payment-contact"><span class="payment-contact-label"><span data-payment-copy="contactLabel">Contact:</span></span><a data-contact-email="" data-email-link="" href="mailto:pm9support@gmail.com">pm9support@gmail.com</a><span class="payment-secure-note"><span data-payment-copy="secureNote">License is issued after payment verification.</span></span></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="final-cta">
+<div class="kicker">MAKE YOUR WORKFLOW YOURS</div>
+<h2>Less chart clutter. More control over your trading workflow.</h2>
+<p>Explore PM9 Trade Manager v<span class="version-value" data-site-version="">19.41</span> with the 14-day demo trial, then contact support for license information.</p>
+<div class="final-actions">
+<a class="btn btn-primary" href="#contact-support">Explore the free trial</a>
+<a class="btn btn-ghost" data-email-link="" href="mailto:pm9support@gmail.com?subject=PM9%20Trade%20Manager%20-%20Purchase%20Enquiry">pm9support@gmail.com</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-top">
+<a class="footbrand" href="#home"><span class="brandmark">P9</span> PM9 TRADE MANAGER</a>
+</div>
+<div class="fineprint"><strong>Risk disclosure:</strong> PM9 is a trade-management utility, not an investment service or a trading strategy. It does not guarantee profits, prevent losses or guarantee compliance with any broker or proprietary trading firm's rules. Trading involves significant risk. You are responsible for order settings, position sizing and monitoring your account. Broker execution, symbol specifications, slippage and terminal permissions may affect results.</div>
+<div class="fineprint">© <span id="year"></span> PM9 Trade Manager · v<span class="version-value" data-site-version="">19.41</span> · All rights reserved.</div>
+</div>
+</footer>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
+<script>
+(() => {
+  'use strict';
+  const LANG = "en";
+  const LOCALE = "en-US";
+  const LOCAL_CONFIG_KEY = "pm9-site-config-local-en-v19.58";
+  const body = document.body;
+  const root = document.documentElement;
+  const menuToggle = document.getElementById('menuToggle');
+  const navlinks = document.getElementById('navlinks');
+  const year = document.getElementById('year');
+  const backToTop = document.getElementById('backToTop');
+  const themeToggle = document.getElementById('themeToggle');
+  const DEFAULT_CONFIG = {
+    version: '19.41',
+    contactEmail: 'pm9support@gmail.com',
+    telegramUrl: '',
+    pricing: {"monthly": 19, "monthlyOriginal": "", "annual": 149, "annualOriginal": "", "lifetime": 349, "lifetimeOriginal": ""},
+    payment: {"title": "Crypto Payments & License Activation", "intro": "Payment for your PM9 Trade Manager license is accepted via cryptocurrency, including USDT (Tether).", "stepsLabel": "To purchase a license:", "step1Title": "Send your license details", "step1": "Email us your Hardware ID and the required information displayed on the License page of the software.", "step2Title": "Complete the payment", "step2": "Complete the payment and send us the transaction link (TXID).", "step3Title": "Receive your license", "step3": "After verifying your payment, we will generate and send your license.", "contactLabel": "Contact:", "secureNote": "License is issued after payment verification."}
+  };
+  let siteConfig = JSON.parse(JSON.stringify(DEFAULT_CONFIG));
 
-      function makeEmailHref(email, subject, bodyText) {
-        const encodedSubject = encodeURIComponent(subject);
-        const encodedBody = encodeURIComponent(bodyText);
-        if (isMobileMailDevice()) {
-          return 'mailto:' + encodeURIComponent(email) + '?subject=' + encodedSubject + '&body=' + encodedBody;
-        }
-        // Desktop browsers often have no default mail application configured.
-        // Open Gmail's web composer instead of relying on the operating-system mailto handler.
-        return 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(email)
-          + '&su=' + encodedSubject + '&body=' + encodedBody;
+  function mergeConfig(base, incoming) {
+    const result = JSON.parse(JSON.stringify(base));
+    if (!incoming || typeof incoming !== 'object') return result;
+    if (typeof incoming.version === 'string' && incoming.version.trim()) result.version = incoming.version.trim();
+    if (typeof incoming.contactEmail === 'string') result.contactEmail = incoming.contactEmail.trim();
+    if (typeof incoming.telegramUrl === 'string') result.telegramUrl = incoming.telegramUrl.trim();
+    const incomingPricing = incoming.pricing && (incoming.pricing[LANG] || incoming.pricing);
+    if (incomingPricing && typeof incomingPricing === 'object') {
+      for (const key of ['monthly','annual','lifetime']) {
+        const value = incomingPricing[key];
+        if (value !== undefined && value !== null && value !== '' && Number.isFinite(Number(value)) && Number(value) >= 0) result.pricing[key] = Number(value);
+        else if (value === '' || value === null) result.pricing[key] = '';
       }
+      for (const key of ['monthlyOriginal','annualOriginal','lifetimeOriginal']) {
+        const value = incomingPricing[key];
+        if (value === '' || value === null) result.pricing[key] = '';
+        else if (value !== undefined && Number.isFinite(Number(value)) && Number(value) >= 0) result.pricing[key] = Number(value);
+      }
+    }
+    const incomingPayment = incoming.payment && (incoming.payment[LANG] || incoming.payment);
+    if (incomingPayment && typeof incomingPayment === 'object') {
+      for (const key of ['title','intro','stepsLabel','step1Title','step1','step2Title','step2','step3Title','step3','contactLabel','secureNote']) {
+        if (typeof incomingPayment[key] === 'string') result.payment[key] = incomingPayment[key];
+      }
+    }
+    return result;
+  }
 
-      function setEmailLinkTarget(el, enabled) {
-        if (!enabled || isMobileMailDevice()) {
-          el.removeAttribute('target');
-          el.removeAttribute('rel');
-        } else {
-          el.setAttribute('target', '_blank');
-          el.setAttribute('rel', 'noopener noreferrer');
-        }
-      }
+  function formatPrice(value) {
+    if (value === '' || value === null || value === undefined || !Number.isFinite(Number(value))) return '';
+    const digits = new Intl.NumberFormat(LOCALE, {maximumFractionDigits:2}).format(Number(value));
+    return '$' + digits;
+  }
 
-      function applyPurchaseLinks(email) {
-        const plans = {
-          lifetime: {name: 'Lifetime License', duration: 'Unlimited validity', faName: 'لایسنس مادام‌العمر', faDuration: 'نامحدود'},
-          annual: {name: 'Annual License', duration: '12 months', faName: 'لایسنس سالانه', faDuration: '۱۲ ماه'},
-          monthly: {name: '1-Month License', duration: '1 month', faName: 'لایسنس یک‌ماهه', faDuration: '۱ ماه'}
-        };
-        const isFa = body.classList.contains('is-fa');
-        document.querySelectorAll('[data-purchase-link]').forEach(el => {
-          const card = el.closest('.price-card');
-          const priceEl = card?.querySelector('[data-price-value]');
-          const key = priceEl?.dataset.priceValue || '';
-          const plan = plans[key] || {name: 'PM9 License', duration: 'Please confirm the license duration', faName: 'لایسنس PM9', faDuration: 'لطفاً مدت اعتبار را تأیید کنید'};
-          const langKey = isFa ? 'fa' : 'en';
-          const pricing = siteConfig.pricing[langKey] || siteConfig.pricing.en;
-          let payableValue = pricing[key];
-          if ((payableValue === '' || payableValue === null || payableValue === undefined) && isFa) payableValue = siteConfig.pricing.en[key];
-          const payablePrice = formatPrice(payableValue, langKey);
-          const originalPrice = formatPrice(pricing[key + 'Original'], langKey);
-          const price = payablePrice ? (payablePrice + (isFa ? ' دلار' : ' USD')) : (isFa ? 'برای دریافت قیمت با پشتیبانی تماس بگیرید' : 'Please confirm with support');
-          const subject = isFa
-            ? 'PM9 Trade Manager - درخواست خرید ' + plan.faName
-            : 'PM9 Trade Manager - ' + plan.name + ' Purchase Request';
-          const bodyLines = isFa ? [
-            'سلام پشتیبانی PM9،',
-            '',
-            'مایلم لایسنس زیر را برای PM9 Trade Manager تهیه کنم:',
-            'پلن انتخاب‌شده: ' + plan.faName,
-            'مدت اعتبار: ' + plan.faDuration,
-            ...(originalPrice ? ['قیمت اصلی قبل از تخفیف: ' + originalPrice + ' دلار', 'قیمت نهایی قابل پرداخت: ' + price] : ['مبلغ قابل پرداخت: ' + price]),
-            'ظرفیت لایسنس: حداکثر ۵ حساب معاملاتی دمو و/یا ریل روی یک سیستم دارای لایسنس.',
-            '',
-            'لطفاً مراحل پرداخت با تتر (USDT) و فعال‌سازی لایسنس را برای من ارسال کنید.',
-            '',
-            'با تشکر'
-          ] : [
-            'Hello PM9 Support,',
-            '',
-            'I would like to purchase the following PM9 Trade Manager license:',
-            'Selected plan: ' + plan.name,
-            'License duration: ' + plan.duration,
-            ...(originalPrice ? ['Original price before discount: ' + originalPrice + ' USD', 'Final price / amount payable: ' + price] : ['Amount payable: ' + price]),
-            'License capacity: up to 5 demo and/or real MT5 trading accounts on one licensed system.',
-            '',
-            'Please let me know the USDT (Tether) payment and license activation steps.',
-            '',
-            'Thank you.'
-          ];
-          const bodyText = bodyLines.join('\n');
-          el.href = email ? makeEmailHref(email, subject, bodyText) : '#contact';
-          setEmailLinkTarget(el, Boolean(email));
-          el.classList.toggle('is-disabled', !email);
-          el.setAttribute('aria-label', isFa ? 'درخواست ' + plan.faName + ' از طریق ایمیل' : 'Request the ' + plan.name + ' by email');
-        });
+  function renderPrices() {
+    document.querySelectorAll('[data-price-value]').forEach(el => {
+      const key = el.dataset.priceValue;
+      const formatted = formatPrice(siteConfig.pricing[key]);
+      el.textContent = formatted || "Email support for pricing";
+      el.classList.toggle('price-unavailable', !formatted);
+      const card = el.closest('.price-card');
+      const originalEl = card?.querySelector('[data-price-original]');
+      if (originalEl) {
+        const original = formatPrice(siteConfig.pricing[key + 'Original']);
+        originalEl.textContent = original;
+        originalEl.hidden = !original || !formatted;
+        originalEl.setAttribute('aria-label', "Original price before discount");
       }
+      const unitEl = card?.querySelector('[data-price-unit]');
+      if (unitEl) unitEl.textContent = "USD";
+    });
+  }
 
-      function applySiteConfig() {
-        document.querySelectorAll('[data-site-version]').forEach(el => el.textContent = siteConfig.version);
-        const email = siteConfig.contactEmail || '';
-        document.querySelectorAll('[data-contact-email]').forEach(el => el.textContent = email || (body.classList.contains('is-fa') ? 'ایمیل پشتیبانی تنظیم نشده' : 'Support email not configured'));
-        document.querySelectorAll('[data-email-link]').forEach(el => {
-          const isFa = body.classList.contains('is-fa');
-          const subject = isFa ? 'PM9 Trade Manager - درخواست پشتیبانی' : 'PM9 Trade Manager - Support';
-          const bodyText = isFa
-            ? 'سلام پشتیبانی PM9،\n\nدرباره PM9 Trade Manager سوال دارم.\n\nبا تشکر'
-            : 'Hello PM9 Support,\n\nI would like to ask about PM9 Trade Manager.\n\nThank you.';
-          el.href = email ? makeEmailHref(email, subject, bodyText) : '#contact';
-          setEmailLinkTarget(el, Boolean(email));
-          el.classList.toggle('is-disabled', !email);
-        });
-        // Each pricing button opens a pre-filled email identifying the exact plan.
-        // Run after renderPrices() so the email contains the current Admin-configured price.
-        const tg = siteConfig.telegramUrl;
-        document.querySelectorAll('[data-telegram-link]').forEach(el => {
-          if (tg && /^https:\/\//i.test(tg)) { el.href = tg; el.classList.remove('is-disabled'); }
-          else { el.href = '#contact'; el.classList.add('is-disabled'); }
-        });
-        document.querySelectorAll('[data-telegram-pending]').forEach(el => el.style.display = tg ? 'none' : 'block');
-        renderPrices();
-        applyPurchaseLinks(email);
-        applyPaymentCopy();
-        const isFa = body.classList.contains('is-fa');
-        document.title = 'PM9 TradeManager v' + siteConfig.version + (isFa ? ' — مدیریت معاملات در متاتریدر ۵' : ' — MT5 Trade Management');
-        const meta = document.querySelector('meta[name="description"]');
-        if (meta) meta.content = isFa ? 'PM9 TradeManager نسخه ' + siteConfig.version + '؛ اکسپرت متاتریدر ۵ برای مدیریت پوزیشن، سفارش معلق، محدودیت‌های ریسک و گزارش معاملات.' : 'PM9 TradeManager v' + siteConfig.version + ' for MetaTrader 5: position management, visual pending orders, configurable limits and detailed reports.';
-      }
-      async function loadSiteConfig() {
-        try {
-          const response = await fetch('site-config.json?ts=' + Date.now(), {cache:'no-store'});
-          if (response.ok) siteConfig = mergeConfig(siteConfig, await response.json());
-        } catch (_) {}
-        try {
-          const local = localStorage.getItem('pm9-site-config-local');
-          if (local) siteConfig = mergeConfig(siteConfig, JSON.parse(local));
-        } catch (_) {}
-        applySiteConfig();
-      }
+  function applyPaymentCopy() {
+    document.querySelectorAll('[data-payment-copy]').forEach(el => {
+      const key = el.dataset.paymentCopy;
+      if (typeof siteConfig.payment[key] === 'string') el.textContent = siteConfig.payment[key];
+    });
+  }
 
-      function setLanguage(lang) {
-        const fa = lang === 'fa';
-        body.classList.toggle('is-fa', fa);
-        root.lang = fa ? 'fa' : 'en';
-        root.dir = fa ? 'rtl' : 'ltr';
-        langToggle.textContent = fa ? 'EN' : 'FA';
-        langToggle.setAttribute('aria-label', fa ? 'Switch to English' : 'Switch to Persian');
-        document.title = 'PM9 TradeManager v' + siteConfig.version + (fa ? ' — مدیریت معاملات در متاتریدر ۵' : ' — MT5 Trade Management');
-        const meta = document.querySelector('meta[name="description"]');
-        meta.content = fa
-          ? 'PM9 TradeManager نسخه ' + siteConfig.version + '؛ اکسپرت متاتریدر ۵ برای مدیریت پوزیشن، سفارش معلق، محدودیت‌های ریسک و گزارش معاملات.'
-          : 'PM9 TradeManager v' + siteConfig.version + ' for MetaTrader 5: position management, visual pending orders, configurable limits and detailed reports.';
-        document.querySelectorAll('.language-shot[data-en-src][data-fa-src]').forEach(img => {
-          img.src = fa ? img.dataset.faSrc : img.dataset.enSrc;
-          const parentLink = img.closest('a.shot-link');
-          if (parentLink) parentLink.href = fa ? parentLink.dataset.faHref : parentLink.dataset.enHref;
-          img.alt = fa ? (img.dataset.faAlt || img.alt) : (img.dataset.enAlt || img.alt);
-        });
-        document.querySelectorAll('a.shot-link[data-en-href][data-fa-href]').forEach(link => {
-          link.href = fa ? link.dataset.faHref : link.dataset.enHref;
-        });
-        try { localStorage.setItem('pm9-language-v2', lang); } catch (_) {}
-        renderPrices();
-        applyPurchaseLinks(siteConfig.contactEmail || '');
-        applyPaymentCopy();
-        document.querySelector('.nav').style.direction = 'ltr';
-        document.querySelector('.navright').style.direction = 'ltr';
-        document.querySelector('.navlinks').style.direction = fa ? 'rtl' : 'ltr';
-      }
+  function isMobileMailDevice() {
+    const ua = navigator.userAgent || '';
+    return /Android|iPhone|iPad|iPod|IEMobile|Windows Phone|BlackBerry/i.test(ua)
+      || (navigator.userAgentData && navigator.userAgentData.mobile === true)
+      || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  }
 
-      let initial = 'en';
-      try {
-        const saved = localStorage.getItem('pm9-language-v2');
-        if (saved === 'fa' || saved === 'en') initial = saved;
-      } catch (_) {}
-      setLanguage(initial);
-      loadSiteConfig();
-      langToggle.addEventListener('click', () => setLanguage(body.classList.contains('is-fa') ? 'en' : 'fa'));
+  function makeEmailHref(email, subject, bodyText) {
+    const encodedSubject = encodeURIComponent(subject);
+    const encodedBody = encodeURIComponent(bodyText);
+    if (isMobileMailDevice()) return 'mailto:' + encodeURIComponent(email) + '?subject=' + encodedSubject + '&body=' + encodedBody;
+    return 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(email) + '&su=' + encodedSubject + '&body=' + encodedBody;
+  }
 
-      const themeToggle = document.getElementById('themeToggle');
-      function setTheme(theme, save = true) {
-        const light = theme === 'light';
-        body.classList.toggle('is-light', light);
-        themeToggle.textContent = light ? '☾' : '☼';
-        themeToggle.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-        themeToggle.title = light ? 'Switch to dark theme' : 'Switch to light theme';
-        if (save) { try { localStorage.setItem('pm9-theme', light ? 'light' : 'dark'); } catch (_) {} }
-      }
-      let initialTheme = 'dark';
-      try { if (localStorage.getItem('pm9-theme') === 'light') initialTheme = 'light'; } catch (_) {}
-      setTheme(initialTheme, false);
-      themeToggle.addEventListener('click', () => setTheme(body.classList.contains('is-light') ? 'dark' : 'light'));
+  function setEmailLinkTarget(el, enabled) {
+    if (!enabled || isMobileMailDevice()) { el.removeAttribute('target'); el.removeAttribute('rel'); }
+    else { el.setAttribute('target','_blank'); el.setAttribute('rel','noopener noreferrer'); }
+  }
 
-      menuToggle.addEventListener('click', () => {
-        const open = navlinks.classList.toggle('open');
-        menuToggle.setAttribute('aria-expanded', String(open));
-        menuToggle.textContent = open ? '×' : '☰';
-      });
-      function scrollToTarget(targetId) {
-        if (targetId === 'home' || targetId === 'page-top') {
-          window.scrollTo({top:0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
-          return;
-        }
-        const target = document.getElementById(targetId);
-        if (!target) return;
-        const header = document.querySelector('header');
-        const offset = (header ? header.offsetHeight : 76) + 16;
-        const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset);
-        window.scrollTo({top, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
-      }
-      navlinks.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', event => {
-        event.preventDefault();
-        const id = a.getAttribute('href').slice(1);
-        scrollToTarget(id);
-        navlinks.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        menuToggle.textContent = '☰';
-        if (history && history.replaceState) history.replaceState(null, '', '#' + id);
-      }));
-      year.textContent = new Date().getFullYear();
-      const updateTopButton = () => backToTop.classList.toggle('visible', window.scrollY > 420);
-      window.addEventListener('scroll', updateTopButton, {passive:true});
-      updateTopButton();
-      backToTop.addEventListener('click', () => scrollToTarget('home'));
-    })();
-  </script>
+  function applyPurchaseLinks(email) {
+    const plans = {
+      ...{"lifetime": {"name": "Lifetime License", "duration": "Unlimited validity", "accounts": 5}, "annual": {"name": "Annual License", "duration": "12 months", "accounts": 2}, "monthly": {"name": "1-Month License", "duration": "1 month", "accounts": 1}}
+    };
+    document.querySelectorAll('[data-purchase-link]').forEach(el => {
+      const card = el.closest('.price-card');
+      const priceEl = card?.querySelector('[data-price-value]');
+      const key = priceEl?.dataset.priceValue || '';
+      const plan = plans[key] || {name:"PM9 License", duration:"Please confirm the license duration", accounts:1};
+      const payablePrice = formatPrice(siteConfig.pricing[key]);
+      const originalPrice = payablePrice ? formatPrice(siteConfig.pricing[key + 'Original']) : '';
+      const amountDue = payablePrice ? payablePrice + ' USD' : "Please confirm the price with support";
+      const subject = "PM9 Trade Manager - " + plan.name;
+      const bodyLines = ["Hello PM9 Support,", "", "I would like to purchase the following PM9 Trade Manager license:", "Selected plan: ", "License duration: "];
+      bodyLines[3] += plan.name;
+      bodyLines[4] += plan.duration;
+      if (originalPrice) bodyLines.push("Original price before discount: " + originalPrice + ' USD');
+      bodyLines.push("Final price / amount payable: " + amountDue);
+      const accountCount = new Intl.NumberFormat(LOCALE, {useGrouping:false}).format(plan.accounts);
+      bodyLines.push('Plan capacity: up to ' + accountCount + ' active MT5 trading ' + (plan.accounts === 1 ? 'account' : 'accounts') + ', demo and/or real, on one licensed computer.');
+      bodyLines.push('', "Please send me the USDT (Tether) payment and license activation instructions.", '', "Thank you.");
+      const bodyText = bodyLines.join('\n');
+      el.href = email ? makeEmailHref(email, subject, bodyText) : '#contact';
+      setEmailLinkTarget(el, Boolean(email));
+      el.classList.toggle('is-disabled', !email);
+      el.setAttribute('aria-label', "Request " + plan.name + " by email");
+    });
+  }
+
+  function applySiteConfig() {
+    document.querySelectorAll('[data-site-version]').forEach(el => el.textContent = siteConfig.version);
+    const email = siteConfig.contactEmail || '';
+    document.querySelectorAll('[data-contact-email]').forEach(el => el.textContent = email || "Support email not configured");
+    document.querySelectorAll('[data-email-link]').forEach(el => {
+      const subject = "PM9 Trade Manager - Support";
+      const bodyText = "Hello PM9 Support,\\n\\nI would like to ask about PM9 Trade Manager.\\n\\nThank you.";
+      el.href = email ? makeEmailHref(email, subject, bodyText) : '#contact';
+      setEmailLinkTarget(el, Boolean(email));
+      el.classList.toggle('is-disabled', !email);
+    });
+    const tg = siteConfig.telegramUrl;
+    document.querySelectorAll('[data-telegram-link]').forEach(el => {
+      if (tg && /^https:\/\//i.test(tg)) { el.href = tg; el.classList.remove('is-disabled'); }
+      else { el.href = '#contact'; el.classList.add('is-disabled'); }
+    });
+    document.querySelectorAll('[data-telegram-pending]').forEach(el => el.style.display = tg ? 'none' : 'block');
+    renderPrices();
+    applyPurchaseLinks(email);
+    applyPaymentCopy();
+    document.title = 'PM9 TradeManager v' + siteConfig.version + " — MT5 Trade Management";
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.content = "PM9 TradeManager v19.41 for MetaTrader 5: position management, previous-day high/low levels, quick pip-based SL/TP adjustment, profit-triggered automatic SL/TP, configurable limits and detailed reports.";
+  }
+
+  async function loadSiteConfig() {
+    try {
+      const response = await fetch('site-config.json?ts=' + Date.now(), {cache:'no-store'});
+      if (response.ok) siteConfig = mergeConfig(siteConfig, await response.json());
+    } catch (_) {}
+    try {
+      const local = localStorage.getItem(LOCAL_CONFIG_KEY);
+      if (local) siteConfig = mergeConfig(siteConfig, JSON.parse(local));
+    } catch (_) {}
+    applySiteConfig();
+  }
+
+  if (LANG === 'fa') {
+    body.classList.add('is-fa'); root.lang = 'fa'; root.dir = 'rtl';
+    const nav = document.querySelector('.nav'); if (nav) nav.style.direction = 'ltr';
+    const nr = document.querySelector('.navright'); if (nr) nr.style.direction = 'ltr';
+    if (navlinks) navlinks.style.direction = 'rtl';
+  } else {
+    body.classList.remove('is-fa'); root.lang = 'en'; root.dir = 'ltr';
+    const nav = document.querySelector('.nav'); if (nav) nav.style.direction = 'ltr';
+    const nr = document.querySelector('.navright'); if (nr) nr.style.direction = 'ltr';
+    if (navlinks) navlinks.style.direction = 'ltr';
+  }
+
+  function setTheme(theme, save = true) {
+    const light = theme === 'light';
+    body.classList.toggle('is-light', light);
+    if (themeToggle) {
+      themeToggle.textContent = light ? '☾' : '☼';
+      themeToggle.setAttribute('aria-label', light ? "Switch to dark theme" : "Switch to light theme");
+      themeToggle.title = light ? "Switch to dark theme" : "Switch to light theme";
+    }
+    if (save) { try { localStorage.setItem('pm9-theme', light ? 'light' : 'dark'); } catch (_) {} }
+  }
+  let initialTheme = 'dark';
+  try { if (localStorage.getItem('pm9-theme') === 'light') initialTheme = 'light'; } catch (_) {}
+  setTheme(initialTheme, false);
+  if (themeToggle) themeToggle.addEventListener('click', () => setTheme(body.classList.contains('is-light') ? 'dark' : 'light'));
+
+  if (menuToggle && navlinks) menuToggle.addEventListener('click', () => {
+    const open = navlinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+
+  function scrollToTarget(targetId) {
+    if (targetId === 'home' || targetId === 'page-top') {
+      window.scrollTo({top:0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+      return;
+    }
+    const target = document.getElementById(targetId);
+    if (!target) return;
+    const header = document.querySelector('header');
+    const offset = (header ? header.offsetHeight : 76) + 16;
+    const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset);
+    window.scrollTo({top, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  }
+  if (navlinks) navlinks.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', event => {
+    event.preventDefault();
+    const id = a.getAttribute('href').slice(1);
+    scrollToTarget(id);
+    navlinks.classList.remove('open');
+    if (menuToggle) { menuToggle.setAttribute('aria-expanded','false'); menuToggle.textContent = '☰'; }
+    if (history && history.replaceState) history.replaceState(null, '', '#' + id);
+  }));
+  if (year) year.textContent = new Date().getFullYear();
+  const updateTopButton = () => { if (backToTop) backToTop.classList.toggle('visible', window.scrollY > 420); };
+  window.addEventListener('scroll', updateTopButton, {passive:true});
+  updateTopButton();
+  if (backToTop) backToTop.addEventListener('click', () => scrollToTarget('home'));
+  loadSiteConfig();
+})();
+</script>
 </body>
 </html>
